@@ -1,0 +1,3722 @@
+[
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "območju",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "takrat",
+    "lema": "takrat",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "poplavah",
+    "lema": "poplava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "voda",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "narasla",
+    "lema": "narasti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "preko",
+    "lema": "preko",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "višine",
+    "lema": "višina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "glave",
+    "lema": "glava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "predstavljate",
+    "lema": "predstavljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "razliko",
+    "lema": "razlika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "količino",
+    "lema": "količina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "mestu",
+    "lema": "mesto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "posledanih",
+    "lema": "posledan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "analizih",
+    "lema": "analiz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "ocenili",
+    "lema": "oceniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "ponekota",
+    "lema": "ponekota",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "večini",
+    "lema": "večina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "teh",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "območji",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "presegal",
+    "lema": "presegati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 22,
+    "beseda": "letno",
+    "lema": "leten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 23,
+    "beseda": "povratno",
+    "lema": "povraten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 24,
+    "beseda": "dobo",
+    "lema": "doba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 26,
+    "beseda": "zatega",
+    "lema": "zateg",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 30,
+    "beseda": "škode",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 33,
+    "beseda": "štejo",
+    "lema": "šteti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 35,
+    "beseda": "milijardah",
+    "lema": "milijarda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 37,
+    "beseda": "mesto",
+    "lema": "mesto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 43,
+    "beseda": "milijoni",
+    "lema": "milijona",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "predvsem",
+    "lema": "predvsem",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "črni",
+    "lema": "črn",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "koroškem",
+    "lema": "koroško",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "poškodovana",
+    "lema": "poškodovan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "cestna",
+    "lema": "cesten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "infrastruktura",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "vnosu",
+    "lema": "vnos",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "ajdo",
+    "lema": "ajda",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "ugotovili",
+    "lema": "ugotoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 24,
+    "beseda": "škode",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 25,
+    "beseda": "čez",
+    "lema": "čez",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 27,
+    "beseda": "milijonov",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "prehodno",
+    "lema": "prehoden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "prehodno",
+    "lema": "prehoden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "mosto",
+    "lema": "mosto",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "zaliti",
+    "lema": "zalit",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "tleli",
+    "lema": "tleli",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "cesti",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "dejansko",
+    "lema": "dejanski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "hudournik",
+    "lema": "hudournik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "krave",
+    "lema": "krava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "nekako",
+    "lema": "nekako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "preživljeni",
+    "lema": "preživljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 24,
+    "beseda": "bistvu",
+    "lema": "bistvo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 25,
+    "beseda": "največ",
+    "lema": "največ",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 26,
+    "beseda": "olajšanje",
+    "lema": "olajšanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "mošti",
+    "lema": "mošti",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "tisuč",
+    "lema": "tisuč",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "kubič",
+    "lema": "kubič",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "metru",
+    "lema": "meter",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "dreka",
+    "lema": "drek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "moram",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "reč",
+    "lema": "reč",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "ven",
+    "lema": "ven",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "spraviti",
+    "lema": "spraviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "očistis",
+    "lema": "očistis",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "čistis",
+    "lema": "čistis",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "očisto",
+    "lema": "očisto",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "proteča",
+    "lema": "protečati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "ljuk",
+    "lema": "člok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "nazaj",
+    "lema": "nazaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "tukaj",
+    "lema": "tukaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "cesti",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "metra",
+    "lema": "meter",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "vodost",
+    "lema": "vodost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "hiši",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 20,
+    "beseda": "meter",
+    "lema": "meter",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "imeli",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "obličeno",
+    "lema": "obličeno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "telefon",
+    "lema": "telefon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "denarnica",
+    "lema": "denarnica",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 24,
+    "beseda": "ostalo",
+    "lema": "ostati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "zatelja",
+    "lema": "zatelja",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "plus",
+    "lema": "plus",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "pršo",
+    "lema": "pršo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "hiši",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "datja",
+    "lema": "dotje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "strica",
+    "lema": "stric",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "sesedov",
+    "lema": "sesed",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "imel",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "elektrike",
+    "lema": "elektrika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "imel",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "interneta",
+    "lema": "internet",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "imel",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "kuhne",
+    "lema": "kuhen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "nič",
+    "lema": "nič",
+    "del_govora": "PRON"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "imel",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "tukaj",
+    "lema": "tukaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "najprej",
+    "lema": "najprej",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "zašnem",
+    "lema": "zašniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "zahvalo",
+    "lema": "zahvala",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "trenutno",
+    "lema": "trenutno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "pomagajo",
+    "lema": "pomagati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "apeliram",
+    "lema": "apelirati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "prijavljajo",
+    "lema": "prijavljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "skozi",
+    "lema": "skozi",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "aplikacijo",
+    "lema": "aplikacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "primer",
+    "lema": "primer",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "zjutraj",
+    "lema": "zjutraj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "dobili",
+    "lema": "dobiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "zahtevkov",
+    "lema": "zahtevek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "napotitev",
+    "lema": "napotitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "različnih",
+    "lema": "različen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "skupin",
+    "lema": "skupina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "moramo",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "vedeti",
+    "lema": "vedeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "teh",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "območjih",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "kamjoni",
+    "lema": "kamjon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "bahri",
+    "lema": "baher",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "voda",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "blato",
+    "lema": "blato",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "plazovi",
+    "lema": "plaz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "aplikaciji",
+    "lema": "aplikacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "prijavljenih",
+    "lema": "prijavljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "okrog",
+    "lema": "okrog",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "posameznikov",
+    "lema": "posameznik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "skupin",
+    "lema": "skupina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "pomeni",
+    "lema": "pomeniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "ljudi",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 20,
+    "beseda": "radi",
+    "lema": "rad",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 21,
+    "beseda": "pomagali",
+    "lema": "pomagati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "nekateri",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "seveda",
+    "lema": "seveda",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "prišli",
+    "lema": "priti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "vrsto",
+    "lema": "vrsta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "včeraj",
+    "lema": "včeraj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "nekateri",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "nekateri",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "seveda",
+    "lema": "seveda",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "jutri",
+    "lema": "jutri",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "ekipe",
+    "lema": "ekipa",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "takoj",
+    "lema": "takoj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "lotile",
+    "lema": "lotiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "sanacije",
+    "lema": "sanacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "pregleda",
+    "lema": "pregled",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "omrežja",
+    "lema": "omrežje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "takoj",
+    "lema": "takoj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "poplavne",
+    "lema": "poplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "vode",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "umaknile",
+    "lema": "umakniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "postavljali",
+    "lema": "postavljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "takoj",
+    "lema": "takoj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "nadomestne",
+    "lema": "nadomesten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "montažne",
+    "lema": "montažen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "mostove",
+    "lema": "most",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "stahovici",
+    "lema": "stahovica",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "beričevem",
+    "lema": "beričev",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "navtiškem",
+    "lema": "navtiški",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "vrhu",
+    "lema": "vrh",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 21,
+    "beseda": "domžalah",
+    "lema": "domžale",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "nadelevali",
+    "lema": "nadelevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "sanacijo",
+    "lema": "sanacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "poškodovanja",
+    "lema": "poškodovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "prometne",
+    "lema": "prometen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "infrastrukture",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "cesto",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "luče",
+    "lema": "luče",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "poplavne",
+    "lema": "poplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "vode",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 20,
+    "beseda": "odnesli",
+    "lema": "odnesti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 23,
+    "beseda": "zagotovili",
+    "lema": "zagotoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 28,
+    "beseda": "interventna",
+    "lema": "interventen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 29,
+    "beseda": "prevoznost",
+    "lema": "prevoznost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 30,
+    "beseda": "ceste",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 31,
+    "beseda": "zagotovljena",
+    "lema": "zagotovljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 33,
+    "beseda": "začetka",
+    "lema": "začetek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 34,
+    "beseda": "šolskega",
+    "lema": "šolski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 35,
+    "beseda": "leta",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "konkretno",
+    "lema": "konkretno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "hišo",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "dobili",
+    "lema": "dobiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "kontacijo",
+    "lema": "kontacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "kmetijsko",
+    "lema": "kmetijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "ministerstvo",
+    "lema": "ministerstvo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "trenutku",
+    "lema": "trenutek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "prispevalo",
+    "lema": "prispevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "škode",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "povzročena",
+    "lema": "povzročen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "direkcija",
+    "lema": "direkcija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "zavode",
+    "lema": "zavod",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "ustrezna",
+    "lema": "ustrezen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "ministerstva",
+    "lema": "ministerstvo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "moram",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "reči",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "govorno",
+    "lema": "govorno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "odzvala",
+    "lema": "odzvati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "glavnem",
+    "lema": "glaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 20,
+    "beseda": "sanirano",
+    "lema": "saniran",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 21,
+    "beseda": "ta",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 22,
+    "beseda": "intervencijski",
+    "lema": "intervencijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 23,
+    "beseda": "del",
+    "lema": "del",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 24,
+    "beseda": "okrepov",
+    "lema": "okrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "pomagali",
+    "lema": "pomagati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "iščejo",
+    "lema": "iskati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "možnosti",
+    "lema": "možnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "država",
+    "lema": "država",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "participirala",
+    "lema": "participirati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "obnovi",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "vejo",
+    "lema": "veja",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "kako",
+    "lema": "kako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "obnovi",
+    "lema": "obnoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "pristopiti",
+    "lema": "pristopiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "dosti",
+    "lema": "dosti",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "ima",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "težave",
+    "lema": "težava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "neposredno",
+    "lema": "neposredno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "ogroža",
+    "lema": "ogrožati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "voda",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "voda",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "zaradi",
+    "lema": "zaradi",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "erozije",
+    "lema": "erozija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "spodjedla",
+    "lema": "spodjesti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "del",
+    "lema": "del",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "njihovga",
+    "lema": "njihov",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 20,
+    "beseda": "terena",
+    "lema": "teren",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "nekateri",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "ogroženi",
+    "lema": "ogrožen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "plazovi",
+    "lema": "plaz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "oziroma",
+    "lema": "oziroma",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "zdrsi",
+    "lema": "zdrs",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "letu",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "opravili",
+    "lema": "opraviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "stotine",
+    "lema": "stotina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "pogovorev",
+    "lema": "pogovor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "individualnih",
+    "lema": "individualen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "neposrednih",
+    "lema": "neposreden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "ljudmi",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "terenu",
+    "lema": "teren",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 33,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "pravzaprav",
+    "lema": "pravzaprav",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 33,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "znamo",
+    "lema": "znati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 33,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "prešteti",
+    "lema": "prešteti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "vede",
+    "lema": "veda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "sodelavci",
+    "lema": "sodelavec",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "dnevno",
+    "lema": "dnevno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "opravljajo",
+    "lema": "opravljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "pogovorev",
+    "lema": "pogovor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "bodi",
+    "lema": "bosti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "telefonu",
+    "lema": "telefon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "odgovarjamo",
+    "lema": "odgovarjati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "številna",
+    "lema": "številen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "elektronska",
+    "lema": "elektronski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "sporočila",
+    "lema": "sporočilo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "poskušamo",
+    "lema": "poskušati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "odgovoriti",
+    "lema": "odgovoriti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "praktično",
+    "lema": "praktično",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "isti",
+    "lema": "isti",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "hvala",
+    "lema": "hvala",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "bogu",
+    "lema": "bogo",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "upravljene",
+    "lema": "upravljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "cenitve",
+    "lema": "cenitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "moram",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "reči",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "korektno",
+    "lema": "korektno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "zadovoljni",
+    "lema": "zadovoljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "vsaj",
+    "lema": "vsaj",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "imamo",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "podlago",
+    "lema": "podlaga",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "prevojšli",
+    "lema": "prevojeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "rekel",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "kišo",
+    "lema": "kišo",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "papir",
+    "lema": "papir",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "čim",
+    "lema": "čim",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "zrihtali",
+    "lema": "zrihtati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "parcelo",
+    "lema": "parcela",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "zabajite",
+    "lema": "zabati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "gotovo",
+    "lema": "gotovo",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 21,
+    "beseda": "začnemo",
+    "lema": "začeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 22,
+    "beseda": "divi",
+    "lema": "diva",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "priprečakujemo",
+    "lema": "priprečakovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "ta",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "informacija",
+    "lema": "informacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "takšna",
+    "lema": "takšen",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "moramo",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "seliti",
+    "lema": "seliti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "interesu",
+    "lema": "interes",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "širše",
+    "lema": "širok",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "skupnosti",
+    "lema": "skupnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "tukaj",
+    "lema": "tukaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "naredili",
+    "lema": "narediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "razlivno",
+    "lema": "razliven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "področje",
+    "lema": "področje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "zaurovali",
+    "lema": "zaurovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "vodno",
+    "lema": "vodno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "večja",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "večja",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "naselja",
+    "lema": "naselje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "zanaprej",
+    "lema": "zanaprej",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "rekli",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "boje",
+    "lema": "boj",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "dali",
+    "lema": "dati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "očkodnino",
+    "lema": "očkodnina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "zadovoljen",
+    "lema": "zadovoljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "ful",
+    "lema": "ful",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "še",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "pomoč",
+    "lema": "pomoč",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "dobi",
+    "lema": "dobiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "zraven",
+    "lema": "zraven",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "ful",
+    "lema": "ful",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "hvaležen",
+    "lema": "hvaležen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "ta",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "interventna",
+    "lema": "interventen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "dela",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "pretekljem",
+    "lema": "pretekelj",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "letu",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "ocenujem",
+    "lema": "ocenovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 19,
+    "beseda": "uspešna",
+    "lema": "uspešen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "delujejo",
+    "lema": "delovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "dela",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "sanacijskim",
+    "lema": "sanacijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "programov",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "bodoče",
+    "lema": "bodoč",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "uredimo",
+    "lema": "urediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "potrebno",
+    "lema": "potreben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "večju",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "odpornost",
+    "lema": "odpornost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "voda",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "podnebne",
+    "lema": "podneben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "spremembe",
+    "lema": "sprememba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "gre",
+    "lema": "iti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "ta",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "popoplavna",
+    "lema": "popoplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 13,
+    "beseda": "obnova",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "upravi",
+    "lema": "uprava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 15,
+    "beseda": "čim",
+    "lema": "čim",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 16,
+    "beseda": "hitreje",
+    "lema": "hitro",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "čim",
+    "lema": "čim",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 6,
+    "beseda": "papirologije",
+    "lema": "papirologija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 7,
+    "beseda": "uspeli",
+    "lema": "uspeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "narediti",
+    "lema": "narediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "letošnjem",
+    "lema": "letošnji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "letu",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "toliko",
+    "lema": "toliko",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "ljudje",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "rekli",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 22,
+    "beseda": "počutijo",
+    "lema": "počutiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 23,
+    "beseda": "varne",
+    "lema": "varen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 49,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "pač",
+    "lema": "pač",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 49,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "sestavili",
+    "lema": "sestaviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 1,
+    "beseda": "veliko",
+    "lema": "veliko",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 3,
+    "beseda": "še",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 4,
+    "beseda": "čaka",
+    "lema": "čakati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 8,
+    "beseda": "grejo",
+    "lema": "iti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "zadeve",
+    "lema": "zadeva",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 11,
+    "beseda": "pravo",
+    "lema": "pravi",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 12,
+    "beseda": "smer",
+    "lema": "smer",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 2,
+    "beseda": "država",
+    "lema": "država",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 5,
+    "beseda": "pravim",
+    "lema": "praviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 9,
+    "beseda": "sme",
+    "lema": "smeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 10,
+    "beseda": "zaspati",
+    "lema": "zaspati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 14,
+    "beseda": "imela",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 17,
+    "beseda": "sliko",
+    "lema": "slika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 18,
+    "beseda": "reševanja",
+    "lema": "reševanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 20,
+    "beseda": "katastrofah",
+    "lema": "katastrofa",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 26,
+    "beseda": "sloveniji",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 27,
+    "beseda": "milijonprocentno",
+    "lema": "milijonprocentno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 28,
+    "beseda": "dogajale",
+    "lema": "dogajati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 29,
+    "beseda": "še",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "token_id": 30,
+    "beseda": "vnaprej",
+    "lema": "vnaprej",
+    "del_govora": "ADV"
+  }
+]

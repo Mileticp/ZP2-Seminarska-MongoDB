@@ -1,0 +1,32 @@
+{
+  "verzijaMongoDB": "7.0.26",
+  "baza": "seminarska_poplave",
+  "dokumenti": {
+    "besede": 775,
+    "stavki": 81,
+    "videoposnetki": 4,
+    "analize": 4
+  },
+  "izvedene_poizvedbe": [
+    {
+      "oznaka": "Q1",
+      "zadetki": 4
+    },
+    {
+      "oznaka": "Q2",
+      "zadetki": 4
+    },
+    {
+      "oznaka": "Q3",
+      "zadetki": 3
+    },
+    {
+      "oznaka": "Q4",
+      "zadetki": 3
+    },
+    {
+      "oznaka": "Q5",
+      "zadetki": 2
+    }
+  ]
+}

@@ -1,24 +1,27 @@
-# Vsebinska analiza videoposnetkov z uporabo MongoDB
+# ZBP2 – Vsebinska analiza videoposnetkov z MongoDB
 
-**Patrik Miletić | Zbirke podatkov 2**
+Analiza štirih slovenskih videoposnetkov o poplavah in obnovi. Prepisi so nastali v Subtitle Edit (Purfview Faster Whisper XXL, large-v3-turbo), jezikovna obdelava pa s CLASSLA.
 
-- `Porocilo.docx`: viri, metode, primerjave in rezultati.
-- `mongodb_export/`: štirje JSON-i za javni prikaz. Vsebujejo 617 lem z besedno vrsto, 64 dolžin stavkov, 4 videe in 4 analize. Pri besedah in stavkih je zaporedje odstranjeno; prepisi in neposredno citirani stavki niso del javnega izvoza. Vsi rezultati poizvedb za zagovor so enaki kot v polnem projektu.
-- `poizvedbe_zagovor.mongodb.js`: posamezne poizvedbe za MongoDB for VS Code, vključno s TF-IDF in petimi vsebinskimi iskanji.
-- `poizvedbe.mongodb.js` in `python/obdelava_zagovor.py`: izvorna koda celotnega postopka uvoza oziroma enostavne lematizacije. Za ti dve skripti potrebuješ dodatne vhodne datoteke iz polnega paketa za pregled; ne zaganjaj ju iz te mape.
-- `Odstopanja_in_pravice.md`: opombe o Subtitle Edit, uradnem prepisu v03 in javni objavi.
+## Datoteke
+- `Porocilo.docx`: opis posnetkov, postopek in ugotovitve.
+- `json/`: izvorni JSON-i za uvoz, teme in parametri iskanja.
+- `mongodb_export/`: polni izvozi štirih zbirk (775 besed, 81 stavkov, 4 videi, 4 analize).
+- `poizvedbe.mongodb.js`: celoten uvoz, agregacije, TF-IDF, updateOne in pet iskanj.
+- `poizvedbe_zagovor.mongodb.js`: posamezne poizvedbe za VS Code.
+- `posodobi_atlas.mongodb.js`: že izvedena nadgradnja, privzeto samo pregled. Ni je treba ponovno zaganjati.
+- `preverjanje_atlas.mongodb.js`: dodatni testi po posodobitvi Atlasa.
+- `rezultati/` in `pregled/Priloga_A_poizvedbe.md`: rezultati in povezava s poizvedbami.
+- `python/` in `prepisi/`: jezikovna obdelava in vhodna besedila.
 
-## Prikaz iz javnega nabora na Windows
+## Zagon
+Atlas je že posodobljen. Za zagovor se poveži na Atlas in v `poizvedbe_zagovor.mongodb.js` zaženi posamezen blok skupaj z `use(...)`. Ne ponavljaj uvoza.
 
-1. Namesti **MongoDB Community Server 7.0 ali novejši**, **MongoDB Database Tools** (za `mongoimport`) in razširitev **MongoDB for VS Code**. Zaženi lokalno storitev MongoDB.
-2. V terminalu PowerShell te mape **na sveži lokalni bazi brez teh zbirk** uvozi štiri izvoze. Ukaz brez `--drop` ne briše obstoječih zbirk, vendar bi ponavljanje dodalo dvojnike. Če si polni projekt že uvozil, ta korak preskoči.
+Za ponovitev celotne analize uporabi ločen lokalni MongoDB 7.0 ali novejši in iz korenske mape zaženi:
 
-   ```powershell
-   foreach ($ime in "besede","stavki","videoposnetki","analize") {
-     mongoimport --uri "mongodb://127.0.0.1:27017" --db seminarska_poplave --collection $ime --file ".\mongodb_export\$ime.json" --jsonArray
-   }
-   ```
+```powershell
+mongosh "mongodb://127.0.0.1:27017" --file poizvedbe.mongodb.js
+```
 
-3. V razširitvi se poveži na `mongodb://127.0.0.1:27017`. Odpri `poizvedbe_zagovor.mongodb.js`. Označi en blok skupaj z `use(...)` in izberi **Run Selected Lines from Playground**.
+Ta skripta ponovno uvozi zapise v01–v04 v lokalni bazi `seminarska_poplave`. Ne zaganjaj je na Atlasu. Rezultati se zapišejo v `rezultati/` in `mongodb_export/`.
 
-Polne zasebne zbirke z besedilom so v ločenem paketu in niso del tega nabora. Pri v01/v02 rezultati iskanja uporabljajo oznaki pod posnetkoma; v poročilu sta za vir navedena naslova odsekov.
+Polni paket je namenjen oddaji oziroma pregledu pri profesorici. Pred javno objavo preveri dovoljenje za ponovno objavo prepisov ali se dogovori za zasebno oddajo. Glej `Odstopanja_in_pravice.md`.

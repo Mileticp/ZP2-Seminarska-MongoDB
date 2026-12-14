@@ -1,0 +1,50 @@
+[
+  {
+    "video_id": "v02",
+    "sentence_id": 1,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Nahajamo se na vceku Savinje, kjer so visoke vode 4. augusta povzročile ogromno škodo.",
+    "stevilo_besed": 13
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Na porečju Savinje s pritoki smo v dneh po 4. augustu do 30. junija izvajali izredne ukrepe.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 3,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Treba je bilo namreč odstraniti, deponirati enormne količine prekomirno odloženih naplavin plavja in zavarovati posamezne poškodbe, kjer je grozilo, da bo obmorebitnih na daljnih padavinah škoda na vstrugah še večja.",
+    "stevilo_besed": 30
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zahvaljujem se vsem, ki so sodelovali pri izvajanju vseh teh ukrepov.",
+    "stevilo_besed": 11
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Do zdaj smo dobro sodelovali tako skoč sasonarjem, kot s dedokcijo zavode in državo.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Upam tudi v bodoče, da bo ta zadeva šla enako naprej.",
+    "stevilo_besed": 11
+  }
+]

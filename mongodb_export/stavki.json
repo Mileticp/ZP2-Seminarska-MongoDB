@@ -1,258 +1,650 @@
 [
   {
     "video_id": "v01",
-    "stevilo_besed": 1
+    "sentence_id": 1,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Občina Kamnik je takrat v noči iz 3. na 4. august doživela naravno katastrofo, katera ne pomnejo niti nestarejše občanke in občani.",
+    "stevilo_besed": 20
   },
   {
     "video_id": "v01",
+    "sentence_id": 2,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Šlo je zato, da nam je dejansko voda zasula dolino Črne, dolino Kamniške bistrice, dolino Bistrišice.",
     "stevilo_besed": 16
   },
   {
     "video_id": "v01",
+    "sentence_id": 3,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Na področju Tunc pa se je sprožilo prek 200 plazov in vsa ta gmota, vse te vode je potem preko mesta Kamnik drvela tukaj proti domžalam in dejansko na večjih delih prestopila svojo strugo in tam delala škodo.",
+    "stevilo_besed": 37
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 4,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Z izrednimi ukrepi smo vzpostavili prvotno strugo, dali Kamniški bistrici dodaten prostor in pri tem premetali približno 100 tisoč kobičnih metrov materijala.",
     "stevilo_besed": 20
   },
   {
     "video_id": "v01",
-    "stevilo_besed": 20
-  },
-  {
-    "video_id": "v01",
+    "sentence_id": 5,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Mi smo izredno zadovoljni, zaseli ponosni za to, da smo uspeli z izrednimi ukrepi preprečati nadaljne razgljivanje rekel v večjih poplavah.",
     "stevilo_besed": 21
   },
   {
     "video_id": "v01",
+    "sentence_id": 6,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zavedamo se pa skupaj z državom, da bo potrebno ogromno dela, da dejansko s protivoplavnimi ukrepi preprečimo razljivanje vode ob večjih neurih.",
     "stevilo_besed": 22
   },
   {
-    "video_id": "v01",
-    "stevilo_besed": 37
-  },
-  {
     "video_id": "v02",
-    "stevilo_besed": 11
-  },
-  {
-    "video_id": "v02",
-    "stevilo_besed": 11
-  },
-  {
-    "video_id": "v02",
+    "sentence_id": 1,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Nahajamo se na vceku Savinje, kjer so visoke vode 4. augusta povzročile ogromno škodo.",
     "stevilo_besed": 13
   },
   {
     "video_id": "v02",
+    "sentence_id": 2,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Na porečju Savinje s pritoki smo v dneh po 4. augustu do 30. junija izvajali izredne ukrepe.",
     "stevilo_besed": 15
   },
   {
     "video_id": "v02",
-    "stevilo_besed": 15
+    "sentence_id": 3,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Treba je bilo namreč odstraniti, deponirati enormne količine prekomirno odloženih naplavin plavja in zavarovati posamezne poškodbe, kjer je grozilo, da bo obmorebitnih na daljnih padavinah škoda na vstrugah še večja.",
+    "stevilo_besed": 30
   },
   {
     "video_id": "v02",
-    "stevilo_besed": 31
+    "sentence_id": 4,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zahvaljujem se vsem, ki so sodelovali pri izvajanju vseh teh ukrepov.",
+    "stevilo_besed": 11
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Do zdaj smo dobro sodelovali tako skoč sasonarjem, kot s dedokcijo zavode in državo.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Upam tudi v bodoče, da bo ta zadeva šla enako naprej.",
+    "stevilo_besed": 11
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 3
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Na tem območju je takrat v poplavah voda narasla preko višine moje glave.",
+    "stevilo_besed": 13
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 3
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Si predstavljate to razliko in količino na tem mestu?",
+    "stevilo_besed": 9
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 4
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Pri to, ki so v posledanih analizih ocenili, da so ponekota pa na večini teh območji presegal 500-letno povratno dobo in zatega se tudi te škode se dan štejo v milijardah na mesto, da bi se v milijoni.",
+    "stevilo_besed": 38
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 4
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Predvsem je bila v Črni na Koroškem poškodovana cestna infrastruktura, tako da smo po vnosu v Ajdo ugotovili, da je te škode čez 200 milijonov.",
+    "stevilo_besed": 24
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 5
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Tam ni bo prehodno, tam ni bo prehodno, mosto so bili zaliti.",
+    "stevilo_besed": 12
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 5
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Tleli po tej cesti, to je bilo dejansko hudournik, ampak krave so nekako bile preživljeni, to nam je bilo v bistvu največ olajšanje.",
+    "stevilo_besed": 23
   },
   {
     "video_id": "v03",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Mošti 12 tisuč kubič in metru tega dreka, da moram ga če reč ven spraviti.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Očistis, pa čistis, pa se že očisto, pa potem spet proteča iz vseh ljuk nazaj.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Ob sedmih je bilo že tukaj na cesti skoraj dva metra vodost, pri nas v hiši pa en meter.",
+    "stevilo_besed": 16
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Vse, kar je bilo, kar smo imeli na sebi obličeno in pa telefon denarnica, to je vse, kar je ostalo.",
+    "stevilo_besed": 20
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Zatelja plus pršo je, dve hiši od nje so v datja, pa od strica.",
+    "stevilo_besed": 13
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "To ni dve dol tudi od sesedov.",
     "stevilo_besed": 6
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 6
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Nisi imel elektrike, nisi imel interneta, nisi imel kuhne.",
+    "stevilo_besed": 9
   },
   {
     "video_id": "v03",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Nič nisi imel.",
+    "stevilo_besed": 3
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Tukaj najprej zašnem zahvalo vsem tistim, ki so, ki bodo in ki trenutno pomagajo.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Apeliram, da se vsi prijavljajo skozi aplikacijo.",
     "stevilo_besed": 7
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 8
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 9
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 9
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 9
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 11
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 11
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 12
-  },
-  {
-    "video_id": "v03",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Za primer, danes od 11. do 7. zjutraj so dobili 90 zahtevkov za napotitev različnih skupin.",
     "stevilo_besed": 13
   },
   {
     "video_id": "v03",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "In moramo vedeti, da so na teh območjih kamjoni, bahri, voda, blato, plazovi.",
     "stevilo_besed": 13
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 13
+    "sentence_id": 19,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Vsega je.",
+    "stevilo_besed": 2
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 14
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 14
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 15
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 16
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 16
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 16
-  },
-  {
-    "video_id": "v03",
+    "sentence_id": 20,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "In je pa v tej aplikaciji prijavljenih okrog 30 tisoč posameznikov in skupin, pomeni ljudi, ki bi radi pomagali.",
     "stevilo_besed": 17
   },
   {
     "video_id": "v03",
+    "sentence_id": 21,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "In nekateri so seveda prišli na vrsto že včeraj, nekateri bodo danes, nekateri bodo pa seveda jutri.",
+    "stevilo_besed": 17
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Naše ekipe so se takoj lotile sanacije in pregleda omrežja, takoj, ko so se poplavne vode umaknile.",
+    "stevilo_besed": 17
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Postavljali so takoj nadomestne montažne mostove v Stahovici, Beričevem, Navtiškem vrhu, pa tudi tu za menoj v Domžalah.",
     "stevilo_besed": 18
   },
   {
     "video_id": "v03",
+    "sentence_id": 24,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Nadelevali so sanacijo poškodovanja prometne infrastrukture, med njimi tudi cesto v Luče, ki so je poplavne vode odnesli in tako zagotovili, da je bila interventna prevoznost ceste zagotovljena do začetka šolskega leta.",
+    "stevilo_besed": 32
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Mi smo konkretno z to hišo dobili 20% kontacijo kmetijsko ministerstvo.",
+    "stevilo_besed": 10
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Na jim je v tem trenutku prispevalo čem skoraj 40% škode, ki je bila povzročena.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Direkcija zavode in ustrezna ministerstva moram reči, da so se zelo govorno odzvala in je zdaj v glavnem sanirano ta intervencijski del okrepov.",
+    "stevilo_besed": 23
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Eni so si že pomagali, pa iščejo možnosti, da bi država participirala pri tej obnovi.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Eni ne vejo, kako obnovi pristopiti.",
+    "stevilo_besed": 5
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Dosti jih ima težave, ker jih neposredno ogroža voda ali pa je voda zaradi erozije spodjedla del njihovga terena.",
     "stevilo_besed": 19
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 19
+    "sentence_id": 31,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Nekateri so ogroženi z plazovi oziroma zdrsi.",
+    "stevilo_besed": 7
   },
   {
     "video_id": "v03",
-    "stevilo_besed": 19
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 19
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 19
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 24
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 24
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 24
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 26
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 26
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 28
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 30
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 30
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 30
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 31
-  },
-  {
-    "video_id": "v03",
-    "stevilo_besed": 33
-  },
-  {
-    "video_id": "v04",
-    "stevilo_besed": 6
-  },
-  {
-    "video_id": "v04",
-    "stevilo_besed": 8
-  },
-  {
-    "video_id": "v04",
-    "stevilo_besed": 12
-  },
-  {
-    "video_id": "v04",
+    "sentence_id": 32,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Mi smo v tem letu opravili na stotine pogovorev, individualnih, neposrednih z ljudmi na terenu.",
     "stevilo_besed": 15
   },
   {
+    "video_id": "v03",
+    "sentence_id": 33,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Pravzaprav jih ne znamo prešteti.",
+    "stevilo_besed": 5
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Poleg tega pa so vede tudi sodelavci dnevno opravljajo več deset pogovorev, bodi si po telefonu.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Odgovarjamo na številna elektronska sporočila in poskušamo odgovoriti praktično isti dan.",
+    "stevilo_besed": 11
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Hvala Bogu, so vse bile upravljene cenitve.",
+    "stevilo_besed": 7
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Moram reči zelo korektno, tako da smo zadovoljni.",
+    "stevilo_besed": 8
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "In vsaj to imamo neko podlago, da si bomo lahko prevojšli, bom tako rekel, kišo.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Papir je, da bi čim prej zrihtali dol za parcelo, pa zabajite, pa gotovo, pa da začnemo divi, da bo.",
+    "stevilo_besed": 20
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "In mi priprečakujemo, da bo ta informacija takšna, da se moramo seliti v interesu širše skupnosti.",
+    "stevilo_besed": 16
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Zato ker bodo potem tukaj naredili razlivno področje in s tem zaurovali dol vodno večja, večja naselja.",
+    "stevilo_besed": 17
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Zanaprej so rekli, da me boje dali očkodnino, z katero sem zadovoljen ful.",
+    "stevilo_besed": 13
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Pa še pomoč dobi zraven pa tako, tako da meni res jaz ful hvaležen.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Ta interventna dela, ki so bile zdaj v pretekljem letu, jaz si jih ocenujem kot zelo uspešna.",
+    "stevilo_besed": 17
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "In tako se delujejo dela tudi v sanacijskim programov za bodoče.",
+    "stevilo_besed": 11
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Da uredimo vse, kar je potrebno za večju odpornost voda, tudi na podnebne spremembe.",
+    "stevilo_besed": 14
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Ker se nam vsem gre za to, da se ta popoplavna obnova upravi čim hitreje.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Da bomo s čim manj papirologije uspeli narediti v letošnjem letu toliko, da bodo lahko ljudje rekli, da se počutijo varne.",
+    "stevilo_besed": 21
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 49,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Pač se bomo sestavili.",
+    "stevilo_besed": 4
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Veliko nas še čaka, ampak vse grejo zadeve v pravo smer.",
+    "stevilo_besed": 11
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • Vlada RS",
+    "besedilo": "Ampak država, zato pravim, da ne sme zaspati, bi to imela lahko za sliko reševanja ob katastrofah, ki se bojo v Sloveniji milijonprocentno dogajale še vnaprej.",
+    "stevilo_besed": 26
+  },
+  {
     "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "V zadnjih letih smo tudi v Sloveniji vedno pogostreje priča ekstremnim vremenskim pojavom, ki močno vplivajo na naše vodotoke in vodno infrastrukturo.",
     "stevilo_besed": 22
   },
   {
     "video_id": "v04",
-    "stevilo_besed": 28
-  },
-  {
-    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Največ škode je pozročila ujma v augustu 2024, ki je razkrila, kako oranljiva je naša obstoječa infrastruktura, a hkrati tudi, kako pomembno je, da jo obnavljamo premišljeno, dolgoročno in trajnostno.",
     "stevilo_besed": 29
   },
   {
     "video_id": "v04",
-    "stevilo_besed": 53
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zato je direkcija Republike Slovenije za vode v preteknem letu pričela izvajati petletni sanacijski program.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Namen tega obsežnega projekta oziroma programa je postopno obnoviti poškodovanje vodno gospodarske objekte in vodotoke po vsej Sloveniji.",
+    "stevilo_besed": 18
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "In sicer tako, da bodo ti pripravljene nove vremenske izzive.",
+    "stevilo_besed": 10
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Ključno za tako velik uspeh je bilo naše stalno delo na terenu.",
+    "stevilo_besed": 12
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Skupaj za župani, posameznimi prebivalci, izvajalci.",
+    "stevilo_besed": 6
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "To je velik dosežek in plot skupnega dela.",
+    "stevilo_besed": 8
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Spremembo sistemske zakonodaje in sprejetljen dveh interventnih zakonov je bilo omogočeno, da so se izplačala in nakazala, predplačila fizičnim osebam za obnovo stanovanja in sicer v znesku skoraj 36 milijonov evrov 7500 posameznikom, kot tudi 218 milijonov evrov občinam za izvedbo nujnih ukrepov pri odpravi posledic naravne nesreče, s čemer je bila obmogočena tudi kontinuirana izvedba obnove, tako z vidika projektiranja, kot tudi z vidika izvedbe gradbenih del.",
+    "stevilo_besed": 64
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Sam program je obsežen, dogotrajen in zahteven, a njegova vrednost se bo pokazala že v naslednjih večjih podavinah.",
+    "stevilo_besed": 18
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Obnova vodne infrastrukture, tako nile gradbeni projekt, je nekako naložba v varnost in odpornost družbe.",
+    "stevilo_besed": 15
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "In če hkrati vključuje tudi so naravne pristope, pomeni tudi prispevke v hranjenju naravnega vodnega in obvodnega prostora.",
+    "stevilo_besed": 18
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Obladovanje poplavne ogroženosti ni stvar enega ukrepa, temveč je posledica dolgoročne naravnanosti in usklajenega delovanja vseh akterjev.",
+    "stevilo_besed": 16
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zato na Ministerstvo za naravne in virjen prostor razvijamo pravno-sistemske rešitve in pojednostavitve, ki so osnovane na znanosti, na sodelovanju z lokalnimi skupnostmi, prostorskim načrtovanjem in sveda z upoštevanjem in veljavljanjem vseh strokovnih kompetenc.",
+    "stevilo_besed": 35
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Ukrepe, ki jih načrtujemo, so osnovani na nivoju povrečji, tam, ker so največji učinki in z ciljem zmenjševanja poplavne ogroženosti na območju pomembnega okliva poplav.",
+    "stevilo_besed": 25
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Pri izvedbi teh ureditev so zelo pomembni vidiki hidraulike, hidrodinamike in pa predvsem hidromorfologije z namenom, da ohranjamo dobro stanje voda, kot je bilo pred posegom, ali pa ga celo izboljšujemo.",
+    "stevilo_besed": 31
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "No in ravno, te ureditev Marga Grabna je takšen primer, da smo na večjih odsekih, izboljša hidromorfologoško stanje, glede na to, kakršna je bilo v preteklosti.",
+    "stevilo_besed": 26
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zdaj pa je nastopil čas za pripravo in izvedbo trajnih rešitev, končnih rešitev, ki bo zagotovili varnost ljudi in spostavili spet stanje vodotokov, ki bodo odporni na podnebne spremembe, bodo so naravno narejeni, tako, da bo na dolgi rok varno življenje na teh območjih, ki jih zdaj saniramo.",
+    "stevilo_besed": 48
   }
 ]

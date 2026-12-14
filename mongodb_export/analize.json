@@ -4,53 +4,53 @@
     "metoda": "TF-IDF",
     "kljucne_besede": [
       {
+        "beseda": "dejansko",
+        "ocena": 0.046209812037329684,
+        "DF": 1
+      },
+      {
         "beseda": "dolina",
-        "ocena": 0.045205250906083384,
+        "ocena": 0.046209812037329684,
         "DF": 1
       },
       {
         "beseda": "bistrica",
-        "ocena": 0.030136833937388925,
+        "ocena": 0.03080654135821979,
         "DF": 1
       },
       {
         "beseda": "kamnik",
-        "ocena": 0.030136833937388925,
+        "ocena": 0.03080654135821979,
         "DF": 1
       },
       {
         "beseda": "kamniški",
-        "ocena": 0.030136833937388925,
+        "ocena": 0.03080654135821979,
         "DF": 1
       },
       {
-        "beseda": "razlivanje",
-        "ocena": 0.030136833937388925,
+        "beseda": "struga",
+        "ocena": 0.03080654135821979,
         "DF": 1
-      },
-      {
-        "beseda": "dejansko",
-        "ocena": 0.022602625453041692,
-        "DF": 2
       },
       {
         "beseda": "bistrišica",
-        "ocena": 0.015068416968694463,
+        "ocena": 0.015403270679109895,
+        "DF": 1
+      },
+      {
+        "beseda": "delati",
+        "ocena": 0.015403270679109895,
         "DF": 1
       },
       {
         "beseda": "dodaten",
-        "ocena": 0.015068416968694463,
+        "ocena": 0.015403270679109895,
         "DF": 1
       },
       {
-        "beseda": "doživeti",
-        "ocena": 0.015068416968694463,
-        "DF": 1
-      },
-      {
-        "beseda": "drveti",
-        "ocena": 0.015068416968694463,
+        "beseda": "domžala",
+        "ocena": 0.015403270679109895,
         "DF": 1
       }
     ],
@@ -58,7 +58,7 @@
       "poplave in obnova",
       "urejanje strug"
     ],
-    "utemeljitev": "Kamnik, Bistrica, dolina in razlivanje kažejo na krajevno poročilo o poplavnih posledicah in delu na strugi.",
+    "utemeljitev": "Kamnik, Bistrica, dolina in struga kažejo na krajevno poročilo o poplavnih posledicah in delu na strugi.",
     "pogostost": [
       {
         "stevilo": 3,
@@ -108,7 +108,7 @@
       {
         "stevilo": 2,
         "video_id": "v01",
-        "lema": "razlivanje"
+        "lema": "struga"
       }
     ]
   },
@@ -118,52 +118,52 @@
     "kljucne_besede": [
       {
         "beseda": "savinja",
-        "ocena": 0.049510512897138946,
+        "ocena": 0.04864190740771546,
+        "DF": 1
+      },
+      {
+        "beseda": "sodelovati",
+        "ocena": 0.04864190740771546,
+        "DF": 1
+      },
+      {
+        "beseda": "daljen",
+        "ocena": 0.02432095370385773,
+        "DF": 1
+      },
+      {
+        "beseda": "dedokcija",
+        "ocena": 0.02432095370385773,
         "DF": 1
       },
       {
         "beseda": "deponirati",
-        "ocena": 0.024755256448569473,
+        "ocena": 0.02432095370385773,
         "DF": 1
       },
       {
         "beseda": "dobro",
-        "ocena": 0.024755256448569473,
+        "ocena": 0.02432095370385773,
         "DF": 1
       },
       {
         "beseda": "enako",
-        "ocena": 0.024755256448569473,
+        "ocena": 0.02432095370385773,
         "DF": 1
       },
       {
         "beseda": "enormen",
-        "ocena": 0.024755256448569473,
+        "ocena": 0.02432095370385773,
         "DF": 1
       },
       {
         "beseda": "groziti",
-        "ocena": 0.024755256448569473,
+        "ocena": 0.02432095370385773,
         "DF": 1
       },
       {
         "beseda": "izvajanje",
-        "ocena": 0.024755256448569473,
-        "DF": 1
-      },
-      {
-        "beseda": "junij",
-        "ocena": 0.024755256448569473,
-        "DF": 1
-      },
-      {
-        "beseda": "koncesionar",
-        "ocena": 0.024755256448569473,
-        "DF": 1
-      },
-      {
-        "beseda": "morebiten",
-        "ocena": 0.024755256448569473,
+        "ocena": 0.02432095370385773,
         "DF": 1
       }
     ],
@@ -171,12 +171,12 @@
       "poplave in obnova",
       "urejanje strug"
     ],
-    "utemeljitev": "Savinja, deponiranje in koncesionar so povezani z odstranjevanjem naplavin in zavarovanjem strug.",
+    "utemeljitev": "Lemi Savinja in deponirati podpreta temo o odstranjevanju naplavin in urejanju strug. Nekatere prepoznane besede so napačne in jih ne uporabljam kot utemeljitev teme.",
     "pogostost": [
       {
         "stevilo": 2,
         "video_id": "v02",
-        "lema": "avgust"
+        "lema": "august"
       },
       {
         "stevilo": 2,
@@ -196,11 +196,6 @@
       {
         "stevilo": 2,
         "video_id": "v02",
-        "lema": "voda"
-      },
-      {
-        "stevilo": 2,
-        "video_id": "v02",
         "lema": "škoda"
       },
       {
@@ -211,12 +206,17 @@
       {
         "stevilo": 1,
         "video_id": "v02",
-        "lema": "deponirati"
+        "lema": "daljen"
       },
       {
         "stevilo": 1,
         "video_id": "v02",
-        "lema": "direkcija"
+        "lema": "dedokcija"
+      },
+      {
+        "stevilo": 1,
+        "video_id": "v02",
+        "lema": "deponirati"
       },
       {
         "stevilo": 1,
@@ -231,53 +231,53 @@
     "kljucne_besede": [
       {
         "beseda": "imeti",
-        "ocena": 0.030721204678557133,
-        "DF": 1
-      },
-      {
-        "beseda": "reči",
-        "ocena": 0.02304090350891785,
-        "DF": 1
-      },
-      {
-        "beseda": "hiša",
-        "ocena": 0.019200752924098206,
+        "ocena": 0.02981278195956754,
         "DF": 1
       },
       {
         "beseda": "morati",
-        "ocena": 0.019200752924098206,
+        "ocena": 0.018632988724729713,
         "DF": 1
       },
       {
         "beseda": "cesta",
-        "ocena": 0.015360602339278566,
+        "ocena": 0.01490639097978377,
         "DF": 1
       },
       {
         "beseda": "nekateri",
-        "ocena": 0.015360602339278566,
+        "ocena": 0.01490639097978377,
         "DF": 1
       },
       {
         "beseda": "dobiti",
-        "ocena": 0.011520451754458925,
+        "ocena": 0.011179793234837827,
         "DF": 1
       },
       {
-        "beseda": "območje",
-        "ocena": 0.011520451754458925,
-        "DF": 1
-      },
-      {
-        "beseda": "opraviti",
-        "ocena": 0.011520451754458925,
+        "beseda": "hiša",
+        "ocena": 0.011179793234837827,
         "DF": 1
       },
       {
         "beseda": "pomagati",
-        "ocena": 0.011520451754458925,
+        "ocena": 0.011179793234837827,
         "DF": 1
+      },
+      {
+        "beseda": "takoj",
+        "ocena": 0.011179793234837827,
+        "DF": 1
+      },
+      {
+        "beseda": "čim",
+        "ocena": 0.011179793234837827,
+        "DF": 1
+      },
+      {
+        "beseda": "reči",
+        "ocena": 0.009316494362364857,
+        "DF": 2
       }
     ],
     "teme": [
@@ -287,29 +287,24 @@
     "utemeljitev": "Pričevanja o hišah in cestah ter lema pomagati podprejo temi o škodi in pomoči ljudem.",
     "pogostost": [
       {
-        "stevilo": 9,
-        "video_id": "v03",
-        "lema": "voda"
-      },
-      {
         "stevilo": 8,
         "video_id": "v03",
         "lema": "imeti"
       },
       {
-        "stevilo": 6,
+        "stevilo": 7,
         "video_id": "v03",
-        "lema": "reči"
-      },
-      {
-        "stevilo": 5,
-        "video_id": "v03",
-        "lema": "hiša"
+        "lema": "voda"
       },
       {
         "stevilo": 5,
         "video_id": "v03",
         "lema": "morati"
+      },
+      {
+        "stevilo": 5,
+        "video_id": "v03",
+        "lema": "reči"
       },
       {
         "stevilo": 4,
@@ -329,7 +324,12 @@
       {
         "stevilo": 3,
         "video_id": "v03",
-        "lema": "naprej"
+        "lema": "hiša"
+      },
+      {
+        "stevilo": 3,
+        "video_id": "v03",
+        "lema": "meter"
       },
       {
         "stevilo": 3,
@@ -343,53 +343,53 @@
     "metoda": "TF-IDF",
     "kljucne_besede": [
       {
-        "beseda": "evro",
-        "ocena": 0.02567211779851649,
-        "DF": 1
-      },
-      {
         "beseda": "izvedba",
-        "ocena": 0.02567211779851649,
+        "ocena": 0.027076061740622864,
         "DF": 1
       },
       {
-        "beseda": "omogočen",
-        "ocena": 0.02567211779851649,
+        "beseda": "pomemben",
+        "ocena": 0.016245637044373717,
         "DF": 1
       },
       {
-        "beseda": "sicer",
-        "ocena": 0.02567211779851649,
+        "beseda": "rešitev",
+        "ocena": 0.016245637044373717,
+        "DF": 1
+      },
+      {
+        "beseda": "stanje",
+        "ocena": 0.016245637044373717,
+        "DF": 1
+      },
+      {
+        "beseda": "vidik",
+        "ocena": 0.016245637044373717,
+        "DF": 1
+      },
+      {
+        "beseda": "voden",
+        "ocena": 0.016245637044373717,
         "DF": 1
       },
       {
         "beseda": "vodotok",
-        "ocena": 0.02567211779851649,
+        "ocena": 0.016245637044373717,
         "DF": 1
       },
       {
-        "beseda": "vremenski",
-        "ocena": 0.02567211779851649,
+        "beseda": "evro",
+        "ocena": 0.010830424696249145,
         "DF": 1
       },
       {
-        "beseda": "slovenija",
-        "ocena": 0.01925408834888737,
-        "DF": 2
-      },
-      {
-        "beseda": "dolgoročno",
-        "ocena": 0.012836058899258245,
+        "beseda": "gradben",
+        "ocena": 0.010830424696249145,
         "DF": 1
       },
       {
-        "beseda": "dosežek",
-        "ocena": 0.012836058899258245,
-        "DF": 1
-      },
-      {
-        "beseda": "ekstremen",
-        "ocena": 0.012836058899258245,
+        "beseda": "hkrati",
+        "ocena": 0.010830424696249145,
         "DF": 1
       }
     ],
@@ -400,54 +400,54 @@
     "utemeljitev": "Vodotok, vremenski in evro se ujemajo s pregledom odpornosti infrastrukture, ukrepov in financiranja.",
     "pogostost": [
       {
-        "stevilo": 3,
-        "video_id": "v04",
-        "lema": "slovenija"
-      },
-      {
-        "stevilo": 2,
-        "video_id": "v04",
-        "lema": "delo"
-      },
-      {
-        "stevilo": 2,
-        "video_id": "v04",
-        "lema": "evro"
-      },
-      {
-        "stevilo": 2,
-        "video_id": "v04",
-        "lema": "infrastruktura"
-      },
-      {
-        "stevilo": 2,
+        "stevilo": 5,
         "video_id": "v04",
         "lema": "izvedba"
       },
       {
-        "stevilo": 2,
+        "stevilo": 5,
         "video_id": "v04",
-        "lema": "kako"
+        "lema": "velik"
       },
       {
-        "stevilo": 2,
+        "stevilo": 4,
         "video_id": "v04",
-        "lema": "leto"
+        "lema": "naraven"
       },
       {
-        "stevilo": 2,
+        "stevilo": 3,
         "video_id": "v04",
-        "lema": "milijon"
+        "lema": "delo"
       },
       {
-        "stevilo": 2,
+        "stevilo": 3,
         "video_id": "v04",
-        "lema": "omogočen"
+        "lema": "infrastruktura"
       },
       {
-        "stevilo": 2,
+        "stevilo": 3,
+        "video_id": "v04",
+        "lema": "obnova"
+      },
+      {
+        "stevilo": 3,
+        "video_id": "v04",
+        "lema": "pomemben"
+      },
+      {
+        "stevilo": 3,
         "video_id": "v04",
         "lema": "program"
+      },
+      {
+        "stevilo": 3,
+        "video_id": "v04",
+        "lema": "rešitev"
+      },
+      {
+        "stevilo": 3,
+        "video_id": "v04",
+        "lema": "slovenija"
       }
     ]
   }

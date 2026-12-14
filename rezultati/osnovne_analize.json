@@ -1,0 +1,6894 @@
+{
+  "pogostost": [
+    {
+      "stevilo": 3,
+      "video_id": "v01",
+      "lema": "dejansko"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v01",
+      "lema": "dolina"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v01",
+      "lema": "ukrep"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v01",
+      "lema": "velik"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v01",
+      "lema": "voda"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v01",
+      "lema": "bistrica"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v01",
+      "lema": "izreden"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v01",
+      "lema": "kamnik"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v01",
+      "lema": "kamniški"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v01",
+      "lema": "struga"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "lema": "august"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "lema": "savinja"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "lema": "sodelovati"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "lema": "ukrep"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "lema": "škoda"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "lema": "bodoč"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "lema": "daljen"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "lema": "dedokcija"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "lema": "deponirati"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "lema": "dobro"
+    },
+    {
+      "stevilo": 8,
+      "video_id": "v03",
+      "lema": "imeti"
+    },
+    {
+      "stevilo": 7,
+      "video_id": "v03",
+      "lema": "voda"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v03",
+      "lema": "morati"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v03",
+      "lema": "reči"
+    },
+    {
+      "stevilo": 4,
+      "video_id": "v03",
+      "lema": "cesta"
+    },
+    {
+      "stevilo": 4,
+      "video_id": "v03",
+      "lema": "leto"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v03",
+      "lema": "dobiti"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v03",
+      "lema": "hiša"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v03",
+      "lema": "meter"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v03",
+      "lema": "območje"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v04",
+      "lema": "izvedba"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v04",
+      "lema": "velik"
+    },
+    {
+      "stevilo": 4,
+      "video_id": "v04",
+      "lema": "naraven"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "delo"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "infrastruktura"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "obnova"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "pomemben"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "program"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "rešitev"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v04",
+      "lema": "slovenija"
+    }
+  ],
+  "tfidf": [
+    {
+      "DF": 1,
+      "lema": "dejansko",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0.046209812037329684
+    },
+    {
+      "DF": 1,
+      "lema": "dolina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0.046209812037329684
+    },
+    {
+      "DF": 1,
+      "lema": "bistrica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "kamnik",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "kamniški",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "struga",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "bistrišica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "delati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "dodaten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "domžala",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "doživeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "drveti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "držav",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "gmota",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 2,
+      "lema": "izreden",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "izredno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "kobičen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "materijal",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "nadaljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "nestar",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "neur",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "noč",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "občan",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "občanka",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "ogromno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "pomniti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "ponosen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "prek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "premetati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "preprečati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "preprečiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "prestopiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "približno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "protivoplaven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "prvoten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "razgljivanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "razljivanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "sprožiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "svoj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "tunc",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "vzpostaviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "zaseti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "zasuti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "zavedati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "črna",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 3,
+      "lema": "ukrep",
+      "IDF": 0.28768207245178085,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0.009589402415059362
+    },
+    {
+      "DF": 3,
+      "lema": "z",
+      "IDF": 0.28768207245178085,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0.009589402415059362
+    },
+    {
+      "DF": 2,
+      "lema": "dati",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "del",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "katastrofa",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "mesto",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "meter",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "naraven",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "občina",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "plaz",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "področje",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "potreben",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "preko",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "prostor",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "reči",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "skupaj",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "takrat",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "tukaj",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "uspeti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 2,
+      "lema": "zadovoljen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.007701635339554948
+    },
+    {
+      "DF": 3,
+      "lema": "august",
+      "IDF": 0.28768207245178085,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.003196467471686454
+    },
+    {
+      "DF": 3,
+      "lema": "delo",
+      "IDF": 0.28768207245178085,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.003196467471686454
+    },
+    {
+      "DF": 3,
+      "lema": "iti",
+      "IDF": 0.28768207245178085,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.003196467471686454
+    },
+    {
+      "DF": 3,
+      "lema": "poplava",
+      "IDF": 0.28768207245178085,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.003196467471686454
+    },
+    {
+      "DF": 4,
+      "lema": "ta",
+      "IDF": 0,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "velik",
+      "IDF": 0,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "voda",
+      "IDF": 0,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "škoda",
+      "IDF": 0,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 1,
+      "lema": "savinja",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0.04864190740771546
+    },
+    {
+      "DF": 1,
+      "lema": "sodelovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0.04864190740771546
+    },
+    {
+      "DF": 1,
+      "lema": "daljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "dedokcija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "deponirati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "dobro",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "enako",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "enormen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "groziti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "izvajanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "junij",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "nahajati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "namreč",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "naplavina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "naprej",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "obmorebiten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "odložen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "odstraniti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "ogromen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "padavina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "plavje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "porečje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "povzročiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "poškodba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "prekomirno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "pritok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "sasonar",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "skoči",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "treba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "upati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "vcek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "visok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "vstruga",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "zahvaljevati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "zavarovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 2,
+      "lema": "bodoč",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "država",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "izreden",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "izvajati",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "količina",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "posamezen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "zadeva",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "zavod",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 2,
+      "lema": "še",
+      "IDF": 0.6931471805599453,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.012160476851928864
+    },
+    {
+      "DF": 3,
+      "lema": "august",
+      "IDF": 0.28768207245178085,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0.010094107805325643
+    },
+    {
+      "DF": 3,
+      "lema": "ukrep",
+      "IDF": 0.28768207245178085,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0.010094107805325643
+    },
+    {
+      "DF": 3,
+      "lema": "iti",
+      "IDF": 0.28768207245178085,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.005047053902662821
+    },
+    {
+      "DF": 4,
+      "lema": "ta",
+      "IDF": 0,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "velik",
+      "IDF": 0,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "voda",
+      "IDF": 0,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "škoda",
+      "IDF": 0,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 1,
+      "lema": "imeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 8,
+      "vse_besede": 372,
+      "TF": 0.021505376344086023,
+      "TF_IDF": 0.02981278195956754
+    },
+    {
+      "DF": 1,
+      "lema": "morati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 5,
+      "vse_besede": 372,
+      "TF": 0.013440860215053764,
+      "TF_IDF": 0.018632988724729713
+    },
+    {
+      "DF": 1,
+      "lema": "cesta",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 4,
+      "vse_besede": 372,
+      "TF": 0.010752688172043012,
+      "TF_IDF": 0.01490639097978377
+    },
+    {
+      "DF": 1,
+      "lema": "nekateri",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 4,
+      "vse_besede": 372,
+      "TF": 0.010752688172043012,
+      "TF_IDF": 0.01490639097978377
+    },
+    {
+      "DF": 1,
+      "lema": "dobiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "hiša",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "pomagati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "takoj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "čim",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 2,
+      "lema": "reči",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 5,
+      "vse_besede": 372,
+      "TF": 0.013440860215053764,
+      "TF_IDF": 0.009316494362364857
+    },
+    {
+      "DF": 1,
+      "lema": "aplikacija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "ful",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 2,
+      "lema": "leto",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 4,
+      "vse_besede": 372,
+      "TF": 0.010752688172043012,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "narediti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "pogovor",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "prehoden",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "sanacija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "seveda",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "skupina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 1,
+      "lema": "telefon",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.007453195489891885
+    },
+    {
+      "DF": 2,
+      "lema": "meter",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.005589896617418913
+    },
+    {
+      "DF": 2,
+      "lema": "območje",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.005589896617418913
+    },
+    {
+      "DF": 2,
+      "lema": "tukaj",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.005589896617418913
+    },
+    {
+      "DF": 2,
+      "lema": "človek",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.005589896617418913
+    },
+    {
+      "DF": 2,
+      "lema": "še",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.005589896617418913
+    },
+    {
+      "DF": 1,
+      "lema": "ajda",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "analiz",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "apelirati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "baher",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "beričev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "bistvo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "blato",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "bogo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "boj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "bosti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "cenitev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "cesten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "dejanski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "del",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "delovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "denarnica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "diva",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "dnevno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "doba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "dogajati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "domžale",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "dosti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "dotje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "drek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "država",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ekipa",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "elektrika",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "elektronski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "erozija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "glava",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "glaven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "gotovo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "govorno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "hitro",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "hudournik",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "hvala",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "hvaležen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "individualen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "informacija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "infrastruktura",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "interes",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "internet",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "intervencijski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "interventen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "iskati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "isti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "jutri",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "kamjon",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "kišo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "kmetijski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "konkretno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "kontacija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "korektno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "koroško",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "krava",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "kubič",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "kuhen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "leten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "letošnji",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "lotiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "luče",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "mesto",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "milijarda",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "milijona",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "milijonprocentno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "ministerstvo",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "montažen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "most",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "mosto",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "mošti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "možnost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "nadelevati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "nadomesten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "najprej",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "napotitev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "narasti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "naselje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "navtiški",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "nazaj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "neposreden",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "neposredno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "nič",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "njihov",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "obličeno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "obnova",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "oceniti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ocenovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "odgovarjati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "odgovoriti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "odnesti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "odzvati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ogrožati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ogrožen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "okrep",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "okrog",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "olajšanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "omrežje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "opraviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "opravljati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ostati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "očistis",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "očisto",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "očkodnina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "papir",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "papirologija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "parcela",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "participirati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pač",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "plaz",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "plus",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "podlaga",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pomoč",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ponekota",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "poplaven",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "popoplaven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "poskušati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "posledan",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "postavljati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "povraten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "povzročen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "počutiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "poškodovan",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "praktično",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pravi",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "praviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pravzaprav",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "predstavljati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pregled",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "presegati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pretekelj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prevojeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prevoznost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prešteti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "preživljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prijavljati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prijavljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "priprečakovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prispevati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pristopiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "priti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "prometen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "protečati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "pršo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "rad",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "razlika",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "razliven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "različen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "reč",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "reševanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "saniran",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "seliti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "sesed",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "sestaviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "skozi",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "slika",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "smer",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "smeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "sodelavec",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "spodjesti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "sporočilo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "spraviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "stahovica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "stotina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "stric",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "teren",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "težava",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "tisuč",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "tleli",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "toliko",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "trenutek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "trenutno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ugotoviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "umakniti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "uprava",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "upravljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "urediti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "uspešen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ustrezen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "veda",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vedeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "veja",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "veliko",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "ven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "večina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "višina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vnaprej",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vnos",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vodost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vrh",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vrsta",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "vsaj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "včeraj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zabati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 2,
+      "lema": "zadovoljen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zagotovljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zahtevek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zahvala",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zalit",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zanaprej",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zaradi",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zaspati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zateg",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zatelja",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zaurovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "začetek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "začeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zašniti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zdrs",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zjutraj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "znati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zraven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "zrihtati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "čakati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "čez",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "čistis",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "člok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "črn",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "širok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "šolski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "šteti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 1,
+      "lema": "številen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0037265977449459425
+    },
+    {
+      "DF": 3,
+      "lema": "z",
+      "IDF": 0.28768207245178085,
+      "video_id": "v03",
+      "stevilo": 4,
+      "vse_besede": 372,
+      "TF": 0.010752688172043012,
+      "TF_IDF": 0.003093355617761085
+    },
+    {
+      "DF": 2,
+      "lema": "bodoč",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "dati",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "direkcija",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "kako",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "katastrofa",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "količina",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "milijon",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "največ",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "nekako",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "obnoviti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "odpornost",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "oziroma",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "podneben",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "področje",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "pomeniti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "posameznik",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "potreben",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "poškodovanje",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "predvsem",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "preko",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "primer",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "program",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "sanacijski",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "skupnost",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "slovenija",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "sprememba",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "takrat",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "takšen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "uspeti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "varen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "vodno",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "zadeva",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "zagotoviti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 2,
+      "lema": "zavod",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0018632988724729713
+    },
+    {
+      "DF": 3,
+      "lema": "delo",
+      "IDF": 0.28768207245178085,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0015466778088805424
+    },
+    {
+      "DF": 3,
+      "lema": "iti",
+      "IDF": 0.28768207245178085,
+      "video_id": "v03",
+      "stevilo": 2,
+      "vse_besede": 372,
+      "TF": 0.005376344086021506,
+      "TF_IDF": 0.0015466778088805424
+    },
+    {
+      "DF": 3,
+      "lema": "poplava",
+      "IDF": 0.28768207245178085,
+      "video_id": "v03",
+      "stevilo": 1,
+      "vse_besede": 372,
+      "TF": 0.002688172043010753,
+      "TF_IDF": 0.0007733389044402712
+    },
+    {
+      "DF": 4,
+      "lema": "ta",
+      "IDF": 0,
+      "video_id": "v03",
+      "stevilo": 6,
+      "vse_besede": 372,
+      "TF": 0.016129032258064516,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "velik",
+      "IDF": 0,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "voda",
+      "IDF": 0,
+      "video_id": "v03",
+      "stevilo": 7,
+      "vse_besede": 372,
+      "TF": 0.01881720430107527,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "škoda",
+      "IDF": 0,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 1,
+      "lema": "izvedba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 5,
+      "vse_besede": 256,
+      "TF": 0.01953125,
+      "TF_IDF": 0.027076061740622864
+    },
+    {
+      "DF": 1,
+      "lema": "pomemben",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "rešitev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "stanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "vidik",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "voden",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "vodotok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "evro",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "gradben",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "hkrati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "namen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 2,
+      "lema": "naraven",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 4,
+      "vse_besede": 256,
+      "TF": 0.015625,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "obsežen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "ogroženost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "osnovan",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "posledica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "projekt",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "sicer",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "sistemski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "ureditev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "varnost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "vremenski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 2,
+      "lema": "infrastruktura",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.008122818522186858
+    },
+    {
+      "DF": 2,
+      "lema": "obnova",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.008122818522186858
+    },
+    {
+      "DF": 2,
+      "lema": "program",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.008122818522186858
+    },
+    {
+      "DF": 2,
+      "lema": "slovenija",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.008122818522186858
+    },
+    {
+      "DF": 3,
+      "lema": "z",
+      "IDF": 0.28768207245178085,
+      "video_id": "v04",
+      "stevilo": 6,
+      "vse_besede": 256,
+      "TF": 0.0234375,
+      "TF_IDF": 0.006742548573088614
+    },
+    {
+      "DF": 1,
+      "lema": "akter",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "cilj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "delovanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "dober",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "dogotrajen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "dolg",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "dolgoročen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "dolgoročno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "dosežek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "družba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "ekstremen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "fizičen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "glede",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "gospodarski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "grabn",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "hidraulika",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "hidrodinamika",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "hidromorfologija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "hidromorfologoški",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "hranjenje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "izboljšati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "izboljševati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "izplačati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "izvajalec",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "izziv",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "kako",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "kakršen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "ključen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "kompetenca",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "kontinuiran",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "končen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "leto",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "lokalen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "marg",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "milijon",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "močno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nakazati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "naložba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "naravnanost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "naravno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "narejen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "naslednji",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nastopiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "načrtovanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "načrtovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nesreča",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nile",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nivo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "njegov",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nov",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "nujen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "objekt",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "obladovanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "obmogočen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "območje",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "obnavljati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "obstoječ",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "obvoden",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "odporen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "odprava",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "odsek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "ohranjati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "okliv",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "omogočen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "oranljiv",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "oseba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "petleten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "plot",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "podavina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pogostrej",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pojav",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pojednostavitev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pokazati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "poplaven",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "poseg",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "postopno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "povrečje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pozročiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "praven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "prebivalec",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "predplačilo",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "premišljeno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "preteken",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "preteklost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "priprava",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pripravljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "prispevek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pristop",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "priča",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "pričeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "projektiranje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "prostor",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "prostorski",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "razkriti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "razvijati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "republika",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "rok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "sanirati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "skupen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "sodelovanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "spostaviti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "sprejetljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 2,
+      "lema": "sprememba",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "stalen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "stanovanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "strokoven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "stvar",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "sveda",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "temveč",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "trajen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "trajnostno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "ujma",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "upoštevanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "usklajen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "uspeh",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "učinek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "vedno",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "veljavljanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "virjen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "vključevati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "vplivati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "vrednost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "zadnji",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "zahteven",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "zakon",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "zakonodaja",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "zmenjševanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "znanost",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "znesek",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "čas",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "življenje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 1,
+      "lema": "župan",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0054152123481245725
+    },
+    {
+      "DF": 3,
+      "lema": "delo",
+      "IDF": 0.28768207245178085,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.003371274286544307
+    },
+    {
+      "DF": 3,
+      "lema": "ukrep",
+      "IDF": 0.28768207245178085,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.003371274286544307
+    },
+    {
+      "DF": 2,
+      "lema": "direkcija",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "interventen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "izvajati",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "ministerstvo",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "največ",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "nekako",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "obnoviti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "občina",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "odpornost",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "oziroma",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "podneben",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "pomeniti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "posamezen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "posameznik",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "poškodovanje",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "predvsem",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "primer",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "sanacijski",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "skupaj",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "skupnost",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "takšen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "teren",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "varen",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "vodno",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "zagotoviti",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 2,
+      "lema": "človek",
+      "IDF": 0.6931471805599453,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.0027076061740622863
+    },
+    {
+      "DF": 3,
+      "lema": "august",
+      "IDF": 0.28768207245178085,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.001123758095514769
+    },
+    {
+      "DF": 3,
+      "lema": "poplava",
+      "IDF": 0.28768207245178085,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0.001123758095514769
+    },
+    {
+      "DF": 4,
+      "lema": "ta",
+      "IDF": 0,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "velik",
+      "IDF": 0,
+      "video_id": "v04",
+      "stevilo": 5,
+      "vse_besede": 256,
+      "TF": 0.01953125,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "voda",
+      "IDF": 0,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0
+    },
+    {
+      "DF": 4,
+      "lema": "škoda",
+      "IDF": 0,
+      "video_id": "v04",
+      "stevilo": 1,
+      "vse_besede": 256,
+      "TF": 0.00390625,
+      "TF_IDF": 0
+    }
+  ],
+  "top": [
+    {
+      "DF": 1,
+      "lema": "dejansko",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0.046209812037329684
+    },
+    {
+      "DF": 1,
+      "lema": "dolina",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 3,
+      "vse_besede": 90,
+      "TF": 0.03333333333333333,
+      "TF_IDF": 0.046209812037329684
+    },
+    {
+      "DF": 1,
+      "lema": "bistrica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "kamnik",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "kamniški",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "struga",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 2,
+      "vse_besede": 90,
+      "TF": 0.022222222222222223,
+      "TF_IDF": 0.03080654135821979
+    },
+    {
+      "DF": 1,
+      "lema": "bistrišica",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "delati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "dodaten",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "domžala",
+      "IDF": 1.3862943611198906,
+      "video_id": "v01",
+      "stevilo": 1,
+      "vse_besede": 90,
+      "TF": 0.011111111111111112,
+      "TF_IDF": 0.015403270679109895
+    },
+    {
+      "DF": 1,
+      "lema": "savinja",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0.04864190740771546
+    },
+    {
+      "DF": 1,
+      "lema": "sodelovati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 2,
+      "vse_besede": 57,
+      "TF": 0.03508771929824561,
+      "TF_IDF": 0.04864190740771546
+    },
+    {
+      "DF": 1,
+      "lema": "daljen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "dedokcija",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "deponirati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "dobro",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "enako",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "enormen",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "groziti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "izvajanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v02",
+      "stevilo": 1,
+      "vse_besede": 57,
+      "TF": 0.017543859649122806,
+      "TF_IDF": 0.02432095370385773
+    },
+    {
+      "DF": 1,
+      "lema": "imeti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 8,
+      "vse_besede": 372,
+      "TF": 0.021505376344086023,
+      "TF_IDF": 0.02981278195956754
+    },
+    {
+      "DF": 1,
+      "lema": "morati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 5,
+      "vse_besede": 372,
+      "TF": 0.013440860215053764,
+      "TF_IDF": 0.018632988724729713
+    },
+    {
+      "DF": 1,
+      "lema": "cesta",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 4,
+      "vse_besede": 372,
+      "TF": 0.010752688172043012,
+      "TF_IDF": 0.01490639097978377
+    },
+    {
+      "DF": 1,
+      "lema": "nekateri",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 4,
+      "vse_besede": 372,
+      "TF": 0.010752688172043012,
+      "TF_IDF": 0.01490639097978377
+    },
+    {
+      "DF": 1,
+      "lema": "dobiti",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "hiša",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "pomagati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "takoj",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 1,
+      "lema": "čim",
+      "IDF": 1.3862943611198906,
+      "video_id": "v03",
+      "stevilo": 3,
+      "vse_besede": 372,
+      "TF": 0.008064516129032258,
+      "TF_IDF": 0.011179793234837827
+    },
+    {
+      "DF": 2,
+      "lema": "reči",
+      "IDF": 0.6931471805599453,
+      "video_id": "v03",
+      "stevilo": 5,
+      "vse_besede": 372,
+      "TF": 0.013440860215053764,
+      "TF_IDF": 0.009316494362364857
+    },
+    {
+      "DF": 1,
+      "lema": "izvedba",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 5,
+      "vse_besede": 256,
+      "TF": 0.01953125,
+      "TF_IDF": 0.027076061740622864
+    },
+    {
+      "DF": 1,
+      "lema": "pomemben",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "rešitev",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "stanje",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "vidik",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "voden",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "vodotok",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 3,
+      "vse_besede": 256,
+      "TF": 0.01171875,
+      "TF_IDF": 0.016245637044373717
+    },
+    {
+      "DF": 1,
+      "lema": "evro",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "gradben",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    },
+    {
+      "DF": 1,
+      "lema": "hkrati",
+      "IDF": 1.3862943611198906,
+      "video_id": "v04",
+      "stevilo": 2,
+      "vse_besede": 256,
+      "TF": 0.0078125,
+      "TF_IDF": 0.010830424696249145
+    }
+  ],
+  "pos": [
+    {
+      "stevilo": 35,
+      "video_id": "v01",
+      "POS": "NOUN"
+    },
+    {
+      "stevilo": 17,
+      "video_id": "v01",
+      "POS": "ADJ"
+    },
+    {
+      "stevilo": 17,
+      "video_id": "v01",
+      "POS": "VERB"
+    },
+    {
+      "stevilo": 8,
+      "video_id": "v01",
+      "POS": "ADV"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v01",
+      "POS": "ADP"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v01",
+      "POS": "PROPN"
+    },
+    {
+      "stevilo": 3,
+      "video_id": "v01",
+      "POS": "DET"
+    },
+    {
+      "stevilo": 23,
+      "video_id": "v02",
+      "POS": "NOUN"
+    },
+    {
+      "stevilo": 13,
+      "video_id": "v02",
+      "POS": "VERB"
+    },
+    {
+      "stevilo": 10,
+      "video_id": "v02",
+      "POS": "ADJ"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v02",
+      "POS": "ADV"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "POS": "DET"
+    },
+    {
+      "stevilo": 2,
+      "video_id": "v02",
+      "POS": "PROPN"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "POS": "CCONJ"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v02",
+      "POS": "PART"
+    },
+    {
+      "stevilo": 146,
+      "video_id": "v03",
+      "POS": "NOUN"
+    },
+    {
+      "stevilo": 84,
+      "video_id": "v03",
+      "POS": "VERB"
+    },
+    {
+      "stevilo": 55,
+      "video_id": "v03",
+      "POS": "ADJ"
+    },
+    {
+      "stevilo": 40,
+      "video_id": "v03",
+      "POS": "ADV"
+    },
+    {
+      "stevilo": 17,
+      "video_id": "v03",
+      "POS": "DET"
+    },
+    {
+      "stevilo": 11,
+      "video_id": "v03",
+      "POS": "PROPN"
+    },
+    {
+      "stevilo": 9,
+      "video_id": "v03",
+      "POS": "PART"
+    },
+    {
+      "stevilo": 8,
+      "video_id": "v03",
+      "POS": "ADP"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v03",
+      "POS": "CCONJ"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v03",
+      "POS": "PRON"
+    },
+    {
+      "stevilo": 129,
+      "video_id": "v04",
+      "POS": "NOUN"
+    },
+    {
+      "stevilo": 69,
+      "video_id": "v04",
+      "POS": "ADJ"
+    },
+    {
+      "stevilo": 21,
+      "video_id": "v04",
+      "POS": "VERB"
+    },
+    {
+      "stevilo": 15,
+      "video_id": "v04",
+      "POS": "ADV"
+    },
+    {
+      "stevilo": 6,
+      "video_id": "v04",
+      "POS": "ADP"
+    },
+    {
+      "stevilo": 6,
+      "video_id": "v04",
+      "POS": "DET"
+    },
+    {
+      "stevilo": 5,
+      "video_id": "v04",
+      "POS": "PROPN"
+    },
+    {
+      "stevilo": 4,
+      "video_id": "v04",
+      "POS": "CCONJ"
+    },
+    {
+      "stevilo": 1,
+      "video_id": "v04",
+      "POS": "PART"
+    }
+  ],
+  "dolzine": [
+    {
+      "stavki": 6,
+      "besede": 136,
+      "povprecje": 22.666666666666668,
+      "min": 16,
+      "max": 37,
+      "video_id": "v01"
+    },
+    {
+      "stavki": 6,
+      "besede": 94,
+      "povprecje": 15.666666666666666,
+      "min": 11,
+      "max": 30,
+      "video_id": "v02"
+    },
+    {
+      "stavki": 51,
+      "besede": 732,
+      "povprecje": 14.352941176470589,
+      "min": 2,
+      "max": 38,
+      "video_id": "v03"
+    },
+    {
+      "stavki": 18,
+      "besede": 416,
+      "povprecje": 23.11111111111111,
+      "min": 6,
+      "max": 64,
+      "video_id": "v04"
+    }
+  ],
+  "dolzineVrste": [
+    {
+      "_id": "dokumentarni ali retrospektivni video",
+      "stavki": 69,
+      "povprecje": 16.63768115942029
+    },
+    {
+      "_id": "informativni prispevek",
+      "stavki": 12,
+      "povprecje": 19.166666666666668
+    }
+  ],
+  "skupne": [
+    {
+      "pojavitve": 13,
+      "lema": "voda"
+    },
+    {
+      "pojavitve": 12,
+      "lema": "velik"
+    },
+    {
+      "pojavitve": 11,
+      "lema": "ta"
+    },
+    {
+      "pojavitve": 7,
+      "lema": "škoda"
+    }
+  ]
+}

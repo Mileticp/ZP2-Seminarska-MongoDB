@@ -1,0 +1,265 @@
+{
+  "vse_leme": [
+    {
+      "a": "v03",
+      "b": "v04",
+      "skupne": [
+        "delo",
+        "direkcija",
+        "infrastruktura",
+        "interventen",
+        "kako",
+        "leto",
+        "milijon",
+        "ministerstvo",
+        "največ",
+        "nekako",
+        "območje",
+        "obnova",
+        "obnoviti",
+        "odpornost",
+        "oziroma",
+        "podneben",
+        "pomeniti",
+        "poplava",
+        "poplaven",
+        "posameznik",
+        "poškodovanje",
+        "predvsem",
+        "primer",
+        "program",
+        "sanacijski",
+        "skupnost",
+        "slovenija",
+        "sprememba",
+        "ta",
+        "takšen",
+        "teren",
+        "varen",
+        "velik",
+        "voda",
+        "vodno",
+        "z",
+        "zagotoviti",
+        "človek",
+        "škoda"
+      ],
+      "unija": 442,
+      "presek": 39,
+      "jaccard": 0.08823529411764706
+    },
+    {
+      "a": "v01",
+      "b": "v03",
+      "skupne": [
+        "dati",
+        "del",
+        "delo",
+        "iti",
+        "katastrofa",
+        "mesto",
+        "meter",
+        "plaz",
+        "področje",
+        "poplava",
+        "potreben",
+        "preko",
+        "reči",
+        "ta",
+        "takrat",
+        "tukaj",
+        "uspeti",
+        "velik",
+        "voda",
+        "z",
+        "zadovoljen",
+        "škoda"
+      ],
+      "unija": 339,
+      "presek": 22,
+      "jaccard": 0.06489675516224189
+    },
+    {
+      "a": "v01",
+      "b": "v04",
+      "skupne": [
+        "august",
+        "delo",
+        "naraven",
+        "občina",
+        "poplava",
+        "prostor",
+        "skupaj",
+        "ta",
+        "ukrep",
+        "velik",
+        "voda",
+        "z",
+        "škoda"
+      ],
+      "unija": 253,
+      "presek": 13,
+      "jaccard": 0.05138339920948617
+    },
+    {
+      "a": "v02",
+      "b": "v03",
+      "skupne": [
+        "bodoč",
+        "država",
+        "iti",
+        "količina",
+        "ta",
+        "velik",
+        "voda",
+        "zadeva",
+        "zavod",
+        "še",
+        "škoda"
+      ],
+      "unija": 328,
+      "presek": 11,
+      "jaccard": 0.03353658536585366
+    },
+    {
+      "a": "v01",
+      "b": "v02",
+      "skupne": [
+        "august",
+        "iti",
+        "izreden",
+        "ta",
+        "ukrep",
+        "velik",
+        "voda",
+        "škoda"
+      ],
+      "unija": 116,
+      "presek": 8,
+      "jaccard": 0.06896551724137931
+    },
+    {
+      "a": "v02",
+      "b": "v04",
+      "skupne": [
+        "august",
+        "izvajati",
+        "posamezen",
+        "ta",
+        "ukrep",
+        "velik",
+        "voda",
+        "škoda"
+      ],
+      "unija": 236,
+      "presek": 8,
+      "jaccard": 0.03389830508474576
+    }
+  ],
+  "kljucne": [
+    {
+      "a": "v01",
+      "b": "v02",
+      "skupne": [],
+      "unija": 20,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v01",
+      "b": "v03",
+      "skupne": [],
+      "unija": 20,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v01",
+      "b": "v04",
+      "skupne": [],
+      "unija": 20,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v02",
+      "b": "v03",
+      "skupne": [],
+      "unija": 20,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v02",
+      "b": "v04",
+      "skupne": [],
+      "unija": 20,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v03",
+      "b": "v04",
+      "skupne": [],
+      "unija": 20,
+      "presek": 0,
+      "jaccard": 0
+    }
+  ],
+  "iskalne": [
+    {
+      "a": "v01",
+      "b": "v02",
+      "skupne": [
+        "ukrep"
+      ],
+      "unija": 27,
+      "presek": 1,
+      "jaccard": 0.037037037037037035
+    },
+    {
+      "a": "v01",
+      "b": "v03",
+      "skupne": [
+        "voda"
+      ],
+      "unija": 27,
+      "presek": 1,
+      "jaccard": 0.037037037037037035
+    },
+    {
+      "a": "v01",
+      "b": "v04",
+      "skupne": [
+        "velik"
+      ],
+      "unija": 30,
+      "presek": 1,
+      "jaccard": 0.03333333333333333
+    },
+    {
+      "a": "v02",
+      "b": "v03",
+      "skupne": [],
+      "unija": 28,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v02",
+      "b": "v04",
+      "skupne": [],
+      "unija": 31,
+      "presek": 0,
+      "jaccard": 0
+    },
+    {
+      "a": "v03",
+      "b": "v04",
+      "skupne": [],
+      "unija": 31,
+      "presek": 0,
+      "jaccard": 0
+    }
+  ]
+}

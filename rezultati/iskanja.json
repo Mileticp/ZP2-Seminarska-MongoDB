@@ -1,0 +1,209 @@
+[
+  {
+    "oznaka": "Q1",
+    "namen": "Po temi",
+    "parametri": {
+      "tema": "poplave in obnova"
+    },
+    "rezultat": [
+      {
+        "video_id": "v01",
+        "naslov": "Izvedeni ukrepi na področju srednje Save",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v02",
+        "naslov": "Izvedeni ukrepi na področju reke Savinje",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v03",
+        "naslov": "Poplave 2023: Po letu dni",
+        "datum": "2024-08-02",
+        "vrsta": "dokumentarni ali retrospektivni video",
+        "teme": [
+          "poplave in obnova",
+          "pomoč prizadetim"
+        ]
+      },
+      {
+        "video_id": "v04",
+        "naslov": "Ko je najtežje, znamo stopiti skupaj - dve leti po poplavah",
+        "datum": "2025-07-30",
+        "vrsta": "dokumentarni ali retrospektivni video",
+        "teme": [
+          "poplave in obnova",
+          "sanacijski program in financiranje"
+        ]
+      }
+    ]
+  },
+  {
+    "oznaka": "Q2",
+    "namen": "Vsaj ena ključna beseda",
+    "parametri": {
+      "kljuci": [
+        "savinja",
+        "kamnik",
+        "hiša",
+        "vodotok"
+      ]
+    },
+    "rezultat": [
+      {
+        "video_id": "v01",
+        "naslov": "Izvedeni ukrepi na področju srednje Save",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v02",
+        "naslov": "Izvedeni ukrepi na področju reke Savinje",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v03",
+        "naslov": "Poplave 2023: Po letu dni",
+        "datum": "2024-08-02",
+        "vrsta": "dokumentarni ali retrospektivni video",
+        "teme": [
+          "poplave in obnova",
+          "pomoč prizadetim"
+        ]
+      },
+      {
+        "video_id": "v04",
+        "naslov": "Ko je najtežje, znamo stopiti skupaj - dve leti po poplavah",
+        "datum": "2025-07-30",
+        "vrsta": "dokumentarni ali retrospektivni video",
+        "teme": [
+          "poplave in obnova",
+          "sanacijski program in financiranje"
+        ]
+      }
+    ]
+  },
+  {
+    "oznaka": "Q3",
+    "namen": "Skupne ključne besede z izbranim videom",
+    "parametri": {
+      "referenca": "v01"
+    },
+    "rezultat": [
+      {
+        "video_id": "v02",
+        "naslov": "Izvedeni ukrepi na področju reke Savinje",
+        "skupne": [
+          "ukrep"
+        ],
+        "stevilo": 1
+      },
+      {
+        "video_id": "v03",
+        "naslov": "Poplave 2023: Po letu dni",
+        "skupne": [
+          "voda"
+        ],
+        "stevilo": 1
+      },
+      {
+        "video_id": "v04",
+        "naslov": "Ko je najtežje, znamo stopiti skupaj - dve leti po poplavah",
+        "skupne": [
+          "velik"
+        ],
+        "stevilo": 1
+      }
+    ]
+  },
+  {
+    "oznaka": "Q4",
+    "namen": "Tema in obdobje",
+    "parametri": {
+      "tema": "poplave in obnova",
+      "od": "2024-08-01",
+      "do": "2024-08-31"
+    },
+    "rezultat": [
+      {
+        "video_id": "v01",
+        "naslov": "Izvedeni ukrepi na področju srednje Save",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v02",
+        "naslov": "Izvedeni ukrepi na področju reke Savinje",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v03",
+        "naslov": "Poplave 2023: Po letu dni",
+        "datum": "2024-08-02",
+        "vrsta": "dokumentarni ali retrospektivni video",
+        "teme": [
+          "poplave in obnova",
+          "pomoč prizadetim"
+        ]
+      }
+    ]
+  },
+  {
+    "oznaka": "Q5",
+    "namen": "Vrsta in tema",
+    "parametri": {
+      "tema": "poplave in obnova",
+      "vrsta": "informativni prispevek"
+    },
+    "rezultat": [
+      {
+        "video_id": "v01",
+        "naslov": "Izvedeni ukrepi na področju srednje Save",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      },
+      {
+        "video_id": "v02",
+        "naslov": "Izvedeni ukrepi na področju reke Savinje",
+        "datum": "2024-08-14",
+        "vrsta": "informativni prispevek",
+        "teme": [
+          "poplave in obnova",
+          "urejanje strug"
+        ]
+      }
+    ]
+  }
+]

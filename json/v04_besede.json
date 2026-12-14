@@ -1,0 +1,2562 @@
+[
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "zadnjih",
+    "lema": "zadnji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "letih",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "sloveniji",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "vedno",
+    "lema": "vedno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "pogostreje",
+    "lema": "pogostrej",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "priča",
+    "lema": "priča",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "ekstremnim",
+    "lema": "ekstremen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "vremenskim",
+    "lema": "vremenski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 13,
+    "beseda": "pojavom",
+    "lema": "pojav",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "močno",
+    "lema": "močno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 17,
+    "beseda": "vplivajo",
+    "lema": "vplivati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "vodotoke",
+    "lema": "vodotok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 22,
+    "beseda": "vodno",
+    "lema": "voden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 1,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 23,
+    "beseda": "infrastrukturo",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "največ",
+    "lema": "največ",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "škode",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "pozročila",
+    "lema": "pozročiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "ujma",
+    "lema": "ujma",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "augustu",
+    "lema": "august",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "razkrila",
+    "lema": "razkriti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 14,
+    "beseda": "kako",
+    "lema": "kako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "oranljiva",
+    "lema": "oranljiv",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "obstoječa",
+    "lema": "obstoječ",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 19,
+    "beseda": "infrastruktura",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 22,
+    "beseda": "hkrati",
+    "lema": "hkrati",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 25,
+    "beseda": "kako",
+    "lema": "kako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 26,
+    "beseda": "pomembno",
+    "lema": "pomemben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 31,
+    "beseda": "obnavljamo",
+    "lema": "obnavljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 32,
+    "beseda": "premišljeno",
+    "lema": "premišljeno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 34,
+    "beseda": "dolgoročno",
+    "lema": "dolgoročno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 2,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 36,
+    "beseda": "trajnostno",
+    "lema": "trajnostno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "direkcija",
+    "lema": "direkcija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "republike",
+    "lema": "republika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "slovenije",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "vode",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "preteknem",
+    "lema": "preteken",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "letu",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "pričela",
+    "lema": "pričeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "izvajati",
+    "lema": "izvajati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 13,
+    "beseda": "petletni",
+    "lema": "petleten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 14,
+    "beseda": "sanacijski",
+    "lema": "sanacijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 3,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "program",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "namen",
+    "lema": "namen",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "obsežnega",
+    "lema": "obsežen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "projekta",
+    "lema": "projekt",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "oziroma",
+    "lema": "oziroma",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 6,
+    "beseda": "programa",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "postopno",
+    "lema": "postopno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "obnoviti",
+    "lema": "obnoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "poškodovanje",
+    "lema": "poškodovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "vodno",
+    "lema": "vodno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "gospodarske",
+    "lema": "gospodarski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 13,
+    "beseda": "objekte",
+    "lema": "objekt",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "vodotoke",
+    "lema": "vodotok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 4,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "sloveniji",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "sicer",
+    "lema": "sicer",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "pripravljene",
+    "lema": "pripravljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "nove",
+    "lema": "nov",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "vremenske",
+    "lema": "vremenski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 5,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "izzive",
+    "lema": "izziv",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "ključno",
+    "lema": "ključen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "velik",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "uspeh",
+    "lema": "uspeh",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "stalno",
+    "lema": "stalen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "delo",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 6,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "terenu",
+    "lema": "teren",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "skupaj",
+    "lema": "skupaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "župani",
+    "lema": "župan",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "posameznimi",
+    "lema": "posamezen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 6,
+    "beseda": "prebivalci",
+    "lema": "prebivalec",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 7,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "izvajalci",
+    "lema": "izvajalec",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "velik",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "dosežek",
+    "lema": "dosežek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 6,
+    "beseda": "plot",
+    "lema": "plot",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "skupnega",
+    "lema": "skupen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 8,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "dela",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "spremembo",
+    "lema": "sprememba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "sistemske",
+    "lema": "sistemski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "zakonodaje",
+    "lema": "zakonodaja",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "sprejetljen",
+    "lema": "sprejetljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "interventnih",
+    "lema": "interventen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "zakonov",
+    "lema": "zakon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "omogočeno",
+    "lema": "omogočen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "izplačala",
+    "lema": "izplačati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "nakazala",
+    "lema": "nakazati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "predplačila",
+    "lema": "predplačilo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 21,
+    "beseda": "fizičnim",
+    "lema": "fizičen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 22,
+    "beseda": "osebam",
+    "lema": "oseba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 24,
+    "beseda": "obnovo",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 25,
+    "beseda": "stanovanja",
+    "lema": "stanovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 27,
+    "beseda": "sicer",
+    "lema": "sicer",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 29,
+    "beseda": "znesku",
+    "lema": "znesek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 32,
+    "beseda": "milijonov",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 33,
+    "beseda": "evrov",
+    "lema": "evro",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 35,
+    "beseda": "posameznikom",
+    "lema": "posameznik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 40,
+    "beseda": "milijonov",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 41,
+    "beseda": "evrov",
+    "lema": "evro",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 42,
+    "beseda": "občinam",
+    "lema": "občina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 44,
+    "beseda": "izvedbo",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 45,
+    "beseda": "nujnih",
+    "lema": "nujen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 46,
+    "beseda": "ukrepov",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 48,
+    "beseda": "odpravi",
+    "lema": "odprava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 49,
+    "beseda": "posledic",
+    "lema": "posledica",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 50,
+    "beseda": "naravne",
+    "lema": "naraven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 51,
+    "beseda": "nesreče",
+    "lema": "nesreča",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 57,
+    "beseda": "obmogočena",
+    "lema": "obmogočen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 59,
+    "beseda": "kontinuirana",
+    "lema": "kontinuiran",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 60,
+    "beseda": "izvedba",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 61,
+    "beseda": "obnove",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 64,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 65,
+    "beseda": "vidika",
+    "lema": "vidik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 66,
+    "beseda": "projektiranja",
+    "lema": "projektiranje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 70,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 71,
+    "beseda": "vidika",
+    "lema": "vidik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 72,
+    "beseda": "izvedbe",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 73,
+    "beseda": "gradbenih",
+    "lema": "gradben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 9,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 74,
+    "beseda": "del",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "program",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "obsežen",
+    "lema": "obsežen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 6,
+    "beseda": "dogotrajen",
+    "lema": "dogotrajen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "zahteven",
+    "lema": "zahteven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "njegova",
+    "lema": "njegov",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "vrednost",
+    "lema": "vrednost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "pokazala",
+    "lema": "pokazati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "naslednjih",
+    "lema": "naslednji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 19,
+    "beseda": "večjih",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 10,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "podavinah",
+    "lema": "podavina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "obnova",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "vodne",
+    "lema": "voden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "infrastrukture",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 6,
+    "beseda": "nile",
+    "lema": "nile",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "gradbeni",
+    "lema": "gradben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "projekt",
+    "lema": "projekt",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "nekako",
+    "lema": "nekako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "naložba",
+    "lema": "naložba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 14,
+    "beseda": "varnost",
+    "lema": "varnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "odpornost",
+    "lema": "odpornost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 11,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 17,
+    "beseda": "družbe",
+    "lema": "družba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "hkrati",
+    "lema": "hkrati",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "vključuje",
+    "lema": "vključevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "naravne",
+    "lema": "naraven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "pristope",
+    "lema": "pristop",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "pomeni",
+    "lema": "pomeniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "prispevke",
+    "lema": "prispevek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 14,
+    "beseda": "hranjenju",
+    "lema": "hranjenje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "naravnega",
+    "lema": "naraven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "vodnega",
+    "lema": "voden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "obvodnega",
+    "lema": "obvoden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 12,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 19,
+    "beseda": "prostora",
+    "lema": "prostor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "obladovanje",
+    "lema": "obladovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "poplavne",
+    "lema": "poplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "ogroženosti",
+    "lema": "ogroženost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "stvar",
+    "lema": "stvar",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "ukrepa",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "temveč",
+    "lema": "temveč",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "posledica",
+    "lema": "posledica",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "dolgoročne",
+    "lema": "dolgoročen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 13,
+    "beseda": "naravnanosti",
+    "lema": "naravnanost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "usklajenega",
+    "lema": "usklajen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "delovanja",
+    "lema": "delovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 13,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "akterjev",
+    "lema": "akter",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "ministerstvo",
+    "lema": "ministerstvo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "naravne",
+    "lema": "naraven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "virjen",
+    "lema": "virjen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "prostor",
+    "lema": "prostor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "razvijamo",
+    "lema": "razvijati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "pravno",
+    "lema": "praven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 12,
+    "beseda": "sistemske",
+    "lema": "sistemski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 13,
+    "beseda": "rešitve",
+    "lema": "rešitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "pojednostavitve",
+    "lema": "pojednostavitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 19,
+    "beseda": "osnovane",
+    "lema": "osnovan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 21,
+    "beseda": "znanosti",
+    "lema": "znanost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 24,
+    "beseda": "sodelovanju",
+    "lema": "sodelovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 25,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 26,
+    "beseda": "lokalnimi",
+    "lema": "lokalen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 27,
+    "beseda": "skupnostmi",
+    "lema": "skupnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 29,
+    "beseda": "prostorskim",
+    "lema": "prostorski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 30,
+    "beseda": "načrtovanjem",
+    "lema": "načrtovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 32,
+    "beseda": "sveda",
+    "lema": "sveda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 33,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 34,
+    "beseda": "upoštevanjem",
+    "lema": "upoštevanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 36,
+    "beseda": "veljavljanjem",
+    "lema": "veljavljanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 38,
+    "beseda": "strokovnih",
+    "lema": "strokoven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 14,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 39,
+    "beseda": "kompetenc",
+    "lema": "kompetenca",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 1,
+    "beseda": "ukrepe",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "načrtujemo",
+    "lema": "načrtovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "osnovani",
+    "lema": "osnovan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "nivoju",
+    "lema": "nivo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "povrečji",
+    "lema": "povrečje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 17,
+    "beseda": "največji",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "učinki",
+    "lema": "učinek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 21,
+    "beseda": "ciljem",
+    "lema": "cilj",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 22,
+    "beseda": "zmenjševanja",
+    "lema": "zmenjševanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 23,
+    "beseda": "poplavne",
+    "lema": "poplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 24,
+    "beseda": "ogroženosti",
+    "lema": "ogroženost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 26,
+    "beseda": "območju",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 27,
+    "beseda": "pomembnega",
+    "lema": "pomemben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 28,
+    "beseda": "okliva",
+    "lema": "okliv",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 15,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 29,
+    "beseda": "poplav",
+    "lema": "poplava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 2,
+    "beseda": "izvedbi",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 3,
+    "beseda": "teh",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "ureditev",
+    "lema": "ureditev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "pomembni",
+    "lema": "pomemben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "vidiki",
+    "lema": "vidik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "hidraulike",
+    "lema": "hidraulika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "hidrodinamike",
+    "lema": "hidrodinamika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 14,
+    "beseda": "predvsem",
+    "lema": "predvsem",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 15,
+    "beseda": "hidromorfologije",
+    "lema": "hidromorfologija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 17,
+    "beseda": "namenom",
+    "lema": "namen",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "ohranjamo",
+    "lema": "ohranjati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 21,
+    "beseda": "dobro",
+    "lema": "dober",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 22,
+    "beseda": "stanje",
+    "lema": "stanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 23,
+    "beseda": "voda",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 29,
+    "beseda": "posegom",
+    "lema": "poseg",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 16,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 35,
+    "beseda": "izboljšujemo",
+    "lema": "izboljševati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 6,
+    "beseda": "ureditev",
+    "lema": "ureditev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "marga",
+    "lema": "marg",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 8,
+    "beseda": "grabna",
+    "lema": "grabn",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "takšen",
+    "lema": "takšen",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "primer",
+    "lema": "primer",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 16,
+    "beseda": "večjih",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 17,
+    "beseda": "odsekih",
+    "lema": "odsek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 19,
+    "beseda": "izboljša",
+    "lema": "izboljšati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "hidromorfologoško",
+    "lema": "hidromorfologoški",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 21,
+    "beseda": "stanje",
+    "lema": "stanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 23,
+    "beseda": "glede",
+    "lema": "glede",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 27,
+    "beseda": "kakršna",
+    "lema": "kakršen",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 17,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 31,
+    "beseda": "preteklosti",
+    "lema": "preteklost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 4,
+    "beseda": "nastopil",
+    "lema": "nastopiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 5,
+    "beseda": "čas",
+    "lema": "čas",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 7,
+    "beseda": "pripravo",
+    "lema": "priprava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 9,
+    "beseda": "izvedbo",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 10,
+    "beseda": "trajnih",
+    "lema": "trajen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 11,
+    "beseda": "rešitev",
+    "lema": "rešitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 13,
+    "beseda": "končnih",
+    "lema": "končen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 14,
+    "beseda": "rešitev",
+    "lema": "rešitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 18,
+    "beseda": "zagotovili",
+    "lema": "zagotoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 19,
+    "beseda": "varnost",
+    "lema": "varnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 20,
+    "beseda": "ljudi",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 22,
+    "beseda": "spostavili",
+    "lema": "spostaviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 24,
+    "beseda": "stanje",
+    "lema": "stanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 25,
+    "beseda": "vodotokov",
+    "lema": "vodotok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 29,
+    "beseda": "odporni",
+    "lema": "odporen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 31,
+    "beseda": "podnebne",
+    "lema": "podneben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 32,
+    "beseda": "spremembe",
+    "lema": "sprememba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 36,
+    "beseda": "naravno",
+    "lema": "naravno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 37,
+    "beseda": "narejeni",
+    "lema": "narejen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 44,
+    "beseda": "dolgi",
+    "lema": "dolg",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 45,
+    "beseda": "rok",
+    "lema": "rok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 46,
+    "beseda": "varno",
+    "lema": "varen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 47,
+    "beseda": "življenje",
+    "lema": "življenje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 49,
+    "beseda": "teh",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 50,
+    "beseda": "območjih",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "sentence_id": 18,
+    "tip_teksta": "dokumentarni ali retrospektivni video",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "token_id": 55,
+    "beseda": "saniramo",
+    "lema": "sanirati",
+    "del_govora": "VERB"
+  }
+]

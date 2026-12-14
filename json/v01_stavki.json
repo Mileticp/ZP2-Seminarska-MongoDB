@@ -1,0 +1,50 @@
+[
+  {
+    "video_id": "v01",
+    "sentence_id": 1,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Občina Kamnik je takrat v noči iz 3. na 4. august doživela naravno katastrofo, katera ne pomnejo niti nestarejše občanke in občani.",
+    "stevilo_besed": 20
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 2,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Šlo je zato, da nam je dejansko voda zasula dolino Črne, dolino Kamniške bistrice, dolino Bistrišice.",
+    "stevilo_besed": 16
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 3,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Na področju Tunc pa se je sprožilo prek 200 plazov in vsa ta gmota, vse te vode je potem preko mesta Kamnik drvela tukaj proti domžalam in dejansko na večjih delih prestopila svojo strugo in tam delala škodo.",
+    "stevilo_besed": 37
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 4,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Z izrednimi ukrepi smo vzpostavili prvotno strugo, dali Kamniški bistrici dodaten prostor in pri tem premetali približno 100 tisoč kobičnih metrov materijala.",
+    "stevilo_besed": 20
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 5,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Mi smo izredno zadovoljni, zaseli ponosni za to, da smo uspeli z izrednimi ukrepi preprečati nadaljne razgljivanje rekel v večjih poplavah.",
+    "stevilo_besed": 21
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 6,
+    "tip_teksta": "informativni prispevek",
+    "vir": "GOV.SI • MNVP in Direkcija RS za vode",
+    "besedilo": "Zavedamo se pa skupaj z državom, da bo potrebno ogromno dela, da dejansko s protivoplavnimi ukrepi preprečimo razljivanje vode ob večjih neurih.",
+    "stevilo_besed": 22
+  }
+]
