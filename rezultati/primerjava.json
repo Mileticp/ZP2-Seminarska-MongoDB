@@ -44,9 +44,7 @@
         "človek",
         "škoda"
       ],
-      "unija": 442,
-      "presek": 39,
-      "jaccard": 0.08823529411764706
+      "presek": 39
     },
     {
       "a": "v01",
@@ -75,9 +73,7 @@
         "zadovoljen",
         "škoda"
       ],
-      "unija": 339,
-      "presek": 22,
-      "jaccard": 0.06489675516224189
+      "presek": 22
     },
     {
       "a": "v01",
@@ -97,9 +93,7 @@
         "z",
         "škoda"
       ],
-      "unija": 253,
-      "presek": 13,
-      "jaccard": 0.05138339920948617
+      "presek": 13
     },
     {
       "a": "v02",
@@ -117,9 +111,7 @@
         "še",
         "škoda"
       ],
-      "unija": 328,
-      "presek": 11,
-      "jaccard": 0.03353658536585366
+      "presek": 11
     },
     {
       "a": "v01",
@@ -134,9 +126,7 @@
         "voda",
         "škoda"
       ],
-      "unija": 116,
-      "presek": 8,
-      "jaccard": 0.06896551724137931
+      "presek": 8
     },
     {
       "a": "v02",
@@ -151,9 +141,7 @@
         "voda",
         "škoda"
       ],
-      "unija": 236,
-      "presek": 8,
-      "jaccard": 0.03389830508474576
+      "presek": 8
     }
   ],
   "kljucne": [
@@ -161,49 +149,37 @@
       "a": "v01",
       "b": "v02",
       "skupne": [],
-      "unija": 20,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v01",
       "b": "v03",
       "skupne": [],
-      "unija": 20,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v01",
       "b": "v04",
       "skupne": [],
-      "unija": 20,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v02",
       "b": "v03",
       "skupne": [],
-      "unija": 20,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v02",
       "b": "v04",
       "skupne": [],
-      "unija": 20,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v03",
       "b": "v04",
       "skupne": [],
-      "unija": 20,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     }
   ],
   "iskalne": [
@@ -213,9 +189,7 @@
       "skupne": [
         "ukrep"
       ],
-      "unija": 27,
-      "presek": 1,
-      "jaccard": 0.037037037037037035
+      "presek": 1
     },
     {
       "a": "v01",
@@ -223,9 +197,7 @@
       "skupne": [
         "voda"
       ],
-      "unija": 27,
-      "presek": 1,
-      "jaccard": 0.037037037037037035
+      "presek": 1
     },
     {
       "a": "v01",
@@ -233,33 +205,25 @@
       "skupne": [
         "velik"
       ],
-      "unija": 30,
-      "presek": 1,
-      "jaccard": 0.03333333333333333
+      "presek": 1
     },
     {
       "a": "v02",
       "b": "v03",
       "skupne": [],
-      "unija": 28,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v02",
       "b": "v04",
       "skupne": [],
-      "unija": 31,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     },
     {
       "a": "v03",
       "b": "v04",
       "skupne": [],
-      "unija": 31,
-      "presek": 0,
-      "jaccard": 0
+      "presek": 0
     }
   ]
 }

@@ -8,7 +8,7 @@
 | Odsek 5.1 | rezultati/osnovne_analize.json → pogostost | 40 vrstic: štiri desetice pogostih vsebinskih lem |
 | Odsek 5.2 | rezultati/osnovne_analize.json → tfidf, top | vse ocene in top 10 za vsak ID; dokumentiran imenovalec in DF |
 | Odsek 5.4 | rezultati/osnovne_analize.json → pos, dolzine, dolzineVrste, skupne | POS, dolžine stavkov po ID in vrsti, skupne leme ter seštevki |
-| Odsek 7 | rezultati/primerjava.json | vseh 6 dvojic, preseki in Jaccard za leme, TF-IDF top 10 ter širše iskalne besede |
+| Odsek 7 | rezultati/primerjava.json | vseh 6 dvojic, preseki za leme, TF-IDF top 10 ter širše iskalne besede |
 | Odsek 8: Q1–Q5 | rezultati/iskanja.json | dejanski zadetki, parametri, naslovi in ujemanja Q3 |
 
 ## Pet izvedenih iskanj

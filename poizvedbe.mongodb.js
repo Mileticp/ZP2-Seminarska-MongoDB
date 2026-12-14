@@ -19,10 +19,6 @@ for (const v of ids) {
   b.besede.insertMany(beri("json/" + v + "_besede.json"));
   b.stavki.insertMany(beri("json/" + v + "_stavki.json"));
 }
-b.videoposnetki.createIndex({video_id:1},{unique:true});
-b.analize.createIndex({video_id:1},{unique:true});
-b.besede.createIndex({video_id:1,sentence_id:1,token_id:1},{unique:true});
-b.stavki.createIndex({video_id:1,sentence_id:1},{unique:true});
 const nasKorpus = {$match:{video_id:{$in:ids}}};
 const zanimive = ["NOUN","PROPN","VERB","ADJ","ADV"];
 
@@ -66,10 +62,6 @@ const skupne = vrni("besede",[nasKorpus,{$group:{_id:"$lema",videi:{$addToSet:"$
 // 6: teme so ročno določene po ogledu vsebine in rezultatov, ne glede na naslov sam.
 const osnovni = {pogostost,tfidf,top,pos,dolzine,dolzineVrste,skupne};
 shrani("rezultati/osnovne_analize.json",osnovni);
-if (process.env.SEMINAR_OSNOVE === "1") {
-  printjson({verzija:db.version(), videi:ids, besede:b.besede.countDocuments({video_id:{$in:ids}})});
-  quit();
-}
 for (const v of ids) {
   if (!teme[v]?.teme?.length) throw new Error("Manjka utemeljitev tem: "+v);
   const kljucne_besede = top.filter(x=>x.video_id===v).map(x=>({beseda:x.lema,ocena:x.TF_IDF,DF:x.DF}));
@@ -82,16 +74,15 @@ for (const v of ids) {
   if (r.matchedCount!==1) throw new Error("Posodobitev "+v);
 }
 
-// 7: šest dvojic. Uporabim Jaccard: presek / unija (delež skupnih lem).
+// 7: primerjava šestih dvojic po številu skupnih lem.
 function primerjaj(zbirka, polje) {
   return vrni(zbirka,[nasKorpus,
     {$group:{_id:"$video_id",besede:{$addToSet:polje}}},
     {$project:{_id:1,besede:{$cond:[{$isArray:{$arrayElemAt:["$besede",0]}},{$arrayElemAt:["$besede",0]},"$besede"]}}},
     {$sort:{_id:1}},{$group:{_id:null,v:{$push:"$$ROOT"}}},
     {$project:{a:"$v",b:"$v"}},{$unwind:"$a"},{$unwind:"$b"},{$match:{$expr:{$lt:["$a._id","$b._id"]}}},
-    {$project:{_id:0,a:"$a._id",b:"$b._id",skupne:{$sortArray:{input:{$setIntersection:["$a.besede","$b.besede"]},sortBy:1}},
-      unija:{$size:{$setUnion:["$a.besede","$b.besede"]}}}},
-    {$set:{presek:{$size:"$skupne"}}},{$set:{jaccard:{$divide:["$presek","$unija"]}}},
+    {$project:{_id:0,a:"$a._id",b:"$b._id",skupne:{$sortArray:{input:{$setIntersection:["$a.besede","$b.besede"]},sortBy:1}}}},
+    {$set:{presek:{$size:"$skupne"}}},
     {$sort:{presek:-1,a:1,b:1}}
   ]);
 }
