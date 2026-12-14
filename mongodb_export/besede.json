@@ -1,0 +1,3087 @@
+[
+  {
+    "video_id": "v01",
+    "lema": "avgust",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "bistrica",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "bistrica",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "bistrišica",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dejansko",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dejansko",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dejansko",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "del",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "delati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dodaten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dolina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dolina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "dolina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "domžale",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "doživeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "drveti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "država",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "gmota",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "hvala",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "iti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "izreden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "izreden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "izredno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "kamnik",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "kamnik",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "kamniški",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "kamniški",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "katastrofa",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "kubičen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "material",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "mesto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "meter",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "nadaljnji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "naliv",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "naraven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "noč",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "občan",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "občanka",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "občina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "ogromno",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v01",
+    "lema": "plaz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "področje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "pomniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "ponosen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "poplava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "potreben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "prek",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v01",
+    "lema": "preko",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v01",
+    "lema": "premetati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "preprečati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "preprečiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "prestopiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "približno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "prostor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "protipoplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "prvoten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "razlivanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "razlivanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "reka",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "skupaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "sprožiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "star",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "struga",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "struga",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "svoj",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v01",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v01",
+    "lema": "takrat",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "tukaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v01",
+    "lema": "tunc",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "uspeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "vesel",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "vzpostaviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v01",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v01",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v01",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v01",
+    "lema": "zadovoljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v01",
+    "lema": "zasuti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "zavedati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v01",
+    "lema": "črna",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v01",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "avgust",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "avgust",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "bodoč",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "deponirati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "direkcija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "dobro",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v02",
+    "lema": "država",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "enako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v02",
+    "lema": "enormen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "groziti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "iti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "izreden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "izvajanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "izvajati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "junij",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "količina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "koncesionar",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "morebiten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "nadaljnji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "nahajati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "namreč",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "naplavina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "naprej",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v02",
+    "lema": "odložen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "odsek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "odstraniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "ogromen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "padavina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "plavje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "porečje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "posamezen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "povzročiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "poškodba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "prekomerno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v02",
+    "lema": "pritok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "savinja",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "savinja",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "sodelovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "sodelovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "struga",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v02",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v02",
+    "lema": "treba",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v02",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "upati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "visok",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v02",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "zadeva",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "zahvaljevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "zavarovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v02",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v02",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v02",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ajda",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "akontacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "analiza",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "apelirati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "aplikacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "aplikacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ati",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "bager",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "beričev",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "blato",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "bodisi",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "bodoč",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "bog",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "cenitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "cesta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "cesten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dejansko",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "del",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "del",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "delati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "denarnica",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "direkcija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dnevno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "doba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dobiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dobiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dobiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dogajati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "domžale",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "dosedanji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "drek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "drugače",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "država",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "država",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ekipa",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "elektrika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "elektronski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "erozija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ful",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ful",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "glava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "glaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hitro",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hiša",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hoteti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hudournik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hvala",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "hvaležen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "imeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "individualen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "informacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "interes",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "internet",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "intervencijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "interventen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "interventen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "iskati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "isti",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "iti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "izseliti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "izveden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "jutri",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "k",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "kako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "kamion",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "katastrofa",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "kmetijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "količina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "konkretno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "korektno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "koroško",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "krava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "kuhinja",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "leten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "letošnji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "lotiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "luknja",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "luče",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "m",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "m.",
+    "del_govora": "X"
+  },
+  {
+    "video_id": "v03",
+    "lema": "m3",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "mesto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "milijarda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "milijonodstotno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ministrstvo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ministrstvo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "montažen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "morati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "most",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "most",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "moči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "možnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nadaljevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nadaljevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nadomesten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "namesto",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "napotitev",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "naprej",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "naprej",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "naprej",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "narasti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "narediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "narediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "naselje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nazaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nekateri",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "neposreden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "neposredno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "nič",
+    "del_govora": "PRON"
+  },
+  {
+    "video_id": "v03",
+    "lema": "njihov",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "območje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ocenjen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ocenjevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odgovarjati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odgovoriti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odnesti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odnesti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odpornost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odstoten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odzvati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "odškodnina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ogrožati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ogrožati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "okrog",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "olajšanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "omrežje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "opraviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "opraviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "opraviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "opravljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ostati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ostati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "otiški",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "oz.",
+    "del_govora": "X"
+  },
+  {
+    "video_id": "v03",
+    "lema": "očistiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "papir",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "papirologija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "parcela",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "plaz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "plaz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "plaz",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "podlaga",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "podneben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "področje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pogovor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pogovor",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pomagati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pomagati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pomagati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pomeniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pomoč",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ponekod",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "poplava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "poplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "poplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "popoplaven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "posameznik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "poskušati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "postaviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "potreben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "povraten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "povzročen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "počutiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "poškodovan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "poškodovan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "praktično",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pravi",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "praviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pravzaprav",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "predstavljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "predvsem",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pregled",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prehoden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prehoden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "preko",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "presegati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pretekel",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pretok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prevoznost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prešteti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prijaviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prijavljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "primer",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prispevati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pristopiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "priteči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "priti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "priti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "privoščiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "pričakovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "prometen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "rad",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "razlika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "različen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reziven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reči",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "reševanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sanacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sanacija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sanacijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "saniran",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sestaviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "seveda",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "skozi",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "skupina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "skupina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "skupnost",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "slika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "smer",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "smeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sodelavec",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sodelovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "spodaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "spodaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "spodjesti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sporočilo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "spraviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "sprememba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "stahovica",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "stotina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "stric",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ta",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "takoj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "takoj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "takoj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "takšen",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "telefon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "telefon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "teren",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "teren",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "težava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "toliko",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "trenutek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "trenutno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "tukaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "tukaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ugotoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "umakniti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "urediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "urediti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "uspeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "uspešen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ustrezen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "varen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vedeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "veja",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "veliko",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "veliko",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v03",
+    "lema": "ven",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "večina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "višina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vnos",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vrh",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vrsta",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vsaj",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vseeno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "vzorno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "včeraj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zadeva",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zadovoljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zadovoljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zagotoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zagotovljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zahtevek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zahvala",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zalit",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zaradi",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zaspati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zavarovati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "začetek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "začeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "začeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zdrs",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "znati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "zraven",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čakati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čez",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čim",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čim",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čim",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čistiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "čistiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "človek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "črn",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "še",
+    "del_govora": "PART"
+  },
+  {
+    "video_id": "v03",
+    "lema": "širok",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v03",
+    "lema": "šolski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "šteti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v03",
+    "lema": "številen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v03",
+    "lema": "živ",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "avgust",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "delo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "direkcija",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "dolgoročno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "dosežek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "ekstremen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "evro",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "evro",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "fizičen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "hkrati",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "infrastruktura",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "interventen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "izplačati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "izvajalec",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "izvajati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "izvedba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "izziv",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "kako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "kako",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "ključen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "kontinuiran",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "leto",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "milijon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "močno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "največ",
+    "del_govora": "DET"
+  },
+  {
+    "video_id": "v04",
+    "lema": "nakazati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "namen",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "naraven",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "nesreča",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "nov",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "nujen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "objekt",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "obnavljati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "obnova",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "obnoviti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "obsežen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "obstoječ",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "občina",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "odprava",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "omogočen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "omogočen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "oseba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "oziroma",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "petleten",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "plod",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "pogosto",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "pojav",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "pomemben",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "posamezen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "posameznik",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "posledica",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "postopno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "povzročiti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "poškodovan",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "prebivalec",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "predplačilo",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "premišljeno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "preteken",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "pripravljen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "priča",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "pričeti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "program",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "projekt",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "ranljiv",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "razkriti",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "republika",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "sanacijski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "sicer",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "sicer",
+    "del_govora": "CCONJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "sistemski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "skupaj",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "skupen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "slovenija",
+    "del_govora": "PROPN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "sprejetje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "sprememba",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "stalen",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "stanovanje",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "teren",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "trajnostno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "ujma",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "ukrep",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "uspeh",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vedno",
+    "del_govora": "ADV"
+  },
+  {
+    "video_id": "v04",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "velik",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "voda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "voden",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vodnogospodarski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vodotok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vodotok",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vplivati",
+    "del_govora": "VERB"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vremenski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "vremenski",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "z",
+    "del_govora": "ADP"
+  },
+  {
+    "video_id": "v04",
+    "lema": "zadnji",
+    "del_govora": "ADJ"
+  },
+  {
+    "video_id": "v04",
+    "lema": "zakon",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "zakonodaja",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "znesek",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "škoda",
+    "del_govora": "NOUN"
+  },
+  {
+    "video_id": "v04",
+    "lema": "župan",
+    "del_govora": "NOUN"
+  }
+]
