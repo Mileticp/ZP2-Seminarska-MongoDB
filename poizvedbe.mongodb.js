@@ -1,4 +1,4 @@
-// 4. Uvoz podatkov (samo prazna lokalna baza)
+// 4. Uvoz podatkov
 /*
 db = db.getSiblingDB("seminarska_poplave");
 const fs = require("node:fs");
@@ -59,7 +59,7 @@ db.stavki.aggregate([
     {$group: {_id: "$tip_teksta", povprecje: {$avg: "$stevilo_besed"}, stavki: {$sum: 1}}}
 ]);
 
-// 6. Shranjevanje analiz (samo prazna lokalna baza)
+// 6. Shranjevanje analiz
 /*
 db = db.getSiblingDB("seminarska_poplave");
 const fs = require("node:fs");
