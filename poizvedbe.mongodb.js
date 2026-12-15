@@ -1,8 +1,4 @@
-// ZBP2 – poizvedbe
-// V MongoDB Playgroundu označi in zaženi posamezen blok skupaj z use(...).
-// Na Atlasu so podatki že uvoženi. Bloka 4 in 6 sta samo za ponovitev na prazni lokalni bazi.
-
-// 4. Uvoz JSON (mongosh, iz korenske mape, samo lokalno)
+// 4. Uvoz podatkov (samo prazna lokalna baza)
 /*
 db = db.getSiblingDB("seminarska_poplave");
 const fs = require("node:fs");
@@ -13,7 +9,7 @@ for (const id of ["v01", "v02", "v03", "v04"]) {
 }
 */
 
-// 5.1 Deset najpogostejših lem (za druge posnetke spremeni video_id)
+// 5.1 Pogostost besed
 use("seminarska_poplave");
 db.besede.aggregate([
     {$match: {video_id: "v01", del_govora: {$in: ["NOUN", "PROPN", "VERB", "ADJ", "ADV"]}}},
@@ -23,7 +19,7 @@ db.besede.aggregate([
     {$limit: 10}
 ]);
 
-// 5.2 TF-IDF – izračun za vse štiri posnetke, nato deset najboljših za v01
+// 5.2 TF-IDF
 use("seminarska_poplave");
 db.besede.aggregate([
   {$match:{video_id:{$in:["v01","v02","v03","v04"]}}},
@@ -63,9 +59,7 @@ db.stavki.aggregate([
     {$group: {_id: "$tip_teksta", povprecje: {$avg: "$stevilo_besed"}, stavki: {$sum: 1}}}
 ]);
 
-// 6. Shranjevanje izračunanih analiz in posodobitev videov.
-// Izvoz mongodb_export/analize.json vsebuje rezultate prejšnjih agregacij in ročno določene teme.
-// Samo na prazni lokalni bazi po uvozu iz točke 4, ne na obstoječem Atlasu.
+// 6. Shranjevanje analiz (samo prazna lokalna baza)
 /*
 db = db.getSiblingDB("seminarska_poplave");
 const fs = require("node:fs");
@@ -80,7 +74,7 @@ for (const analiza of analize) {
 }
 */
 
-// 7.1 Besede, ki se pojavljajo v vseh štirih videih
+// 7.1 Skupne besede
 use("seminarska_poplave");
 db.besede.aggregate([
     {$group: {_id: "$lema", videi: {$addToSet: "$video_id"}, stevilo: {$sum: 1}}},
@@ -88,7 +82,7 @@ db.besede.aggregate([
     {$sort: {stevilo: -1, _id: 1}}
 ]);
 
-// 7.2 Ključne besede, značilne samo za posamezen video (DF = 1)
+// 7.2 Značilne ključne besede
 use("seminarska_poplave");
 db.analize.aggregate([
     {$unwind: "$kljucne_besede"},
@@ -97,8 +91,7 @@ db.analize.aggregate([
     {$sort: {video_id: 1, ocena: -1, beseda: 1}}
 ]);
 
-// 7.3 Primerjava vseh lem dveh videov.
-// Ponovi za vseh šest dvojic, tako da spremeniš ID-ja v $match.
+// 7.3 Primerjava lem
 use("seminarska_poplave");
 db.besede.aggregate([
     {$match: {video_id: {$in: ["v01", "v02"]}}},
@@ -107,8 +100,7 @@ db.besede.aggregate([
     {$group: {_id: null, skupne: {$push: "$_id"}, presek: {$sum: 1}}}
 ]);
 
-// 7.3 Skupne ključne besede dveh videov (top TF-IDF).
-// Za širši seznam spremeni kljucne_besede v iskalne_besede.
+// 7.3 Primerjava ključnih besed
 use("seminarska_poplave");
 db.videoposnetki.aggregate([
     {$match: {video_id: {$in: ["v01", "v02"]}}},
@@ -120,17 +112,17 @@ db.videoposnetki.aggregate([
     {$project: {skupne: 1, presek: {$size: "$skupne"}}}
 ]);
 
-// 8. Q1 – po temi
+// 8.1 Iskanje po temi
 use("seminarska_poplave");
 db.videoposnetki.find({teme: "poplave in obnova"}, {_id: 0, video_id: 1, naslov: 1});
 
-// Q2 – vsaj ena ključna beseda
+// 8.2 Iskanje po ključnih besedah
 use("seminarska_poplave");
 db.videoposnetki.find({
     iskalne_besede: {$in: ["savinja", "kamnik", "hiša", "vodotok"]}
 }, {_id: 0, video_id: 1, naslov: 1});
 
-// Q3 – skupne iskalne besede z v01
+// 8.3 Skupne iskalne besede
 use("seminarska_poplave");
 db.videoposnetki.aggregate([
     {$match: {video_id: "v01"}},
@@ -145,13 +137,13 @@ db.videoposnetki.aggregate([
     {$replaceWith: "$ujemanja"}
 ]);
 
-// Q4 – tema in obdobje
+// 8.4 Tema in obdobje
 use("seminarska_poplave");
 db.videoposnetki.find({
     teme: "poplave in obnova", datum: {$gte: "2024-08-01", $lte: "2024-08-31"}
 }, {_id: 0, video_id: 1, naslov: 1});
 
-// Q5 – vrsta in tema
+// 8.5 Vrsta in tema
 use("seminarska_poplave");
 db.videoposnetki.find({
     vrsta: "informativni prispevek", teme: "poplave in obnova"
