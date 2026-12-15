@@ -4,7 +4,7 @@ Poizvedbe so v datoteki `poizvedbe.mongodb.js`, shranjeni rezultati predhodne iz
 
 | Točka | Rezultati |
 |---|---|
-| 4 in 6 – uvoz in posodobitve | mongodb_export/*.json |
+| 4 in 6 – uvoz in posodobitve | mongodb_export/analize.json, videoposnetki.json; json/ |
 | 5.1 – pogostost | osnovne_analize.json → pogostost |
 | 5.2 – TF-IDF | osnovne_analize.json → tfidf, top |
 | 5.4 – besedne vrste in dolžine stavkov | osnovne_analize.json → pos, dolzine, dolzineVrste |
