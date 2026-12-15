@@ -1,29 +1,26 @@
-# Priloga A: koda in dokazila po točkah
+# Priloga A: poizvedbe in rezultati
 
-`poizvedbe.mongodb.js` je polna izvedljiva priloga k poročilu. Predhodno izpisani rezultati so v `rezultati/`. Parametri za pet iskanj so v `json/iskanja.json`.
+Poizvedbe so v datoteki `poizvedbe.mongodb.js`, shranjeni rezultati predhodne izvedbe pa v mapi `rezultati/`.
 
-| Koda | Izhod po zaganjanju | Kaj najdem v izhodu |
-|---|---|---|
-| Uvoz + posodobitve (uvod in odsek 6) | mongodb_export/*.json | štiri zbirke; videi vsebujejo teme, TF-IDF leme in širši iskalni seznam |
-| Odsek 5.1 | rezultati/osnovne_analize.json → pogostost | 40 vrstic: štiri desetice pogostih vsebinskih lem |
-| Odsek 5.2 | rezultati/osnovne_analize.json → tfidf, top | vse ocene in top 10 za vsak ID; dokumentiran imenovalec in DF |
-| Odsek 5.4 | rezultati/osnovne_analize.json → pos, dolzine, dolzineVrste, skupne | POS, dolžine stavkov po ID in vrsti, skupne leme ter seštevki |
-| Odsek 7 | rezultati/primerjava.json | vseh 6 dvojic, preseki za leme, TF-IDF top 10 ter širše iskalne besede |
-| Odsek 8: Q1–Q5 | rezultati/iskanja.json | dejanski zadetki, parametri, naslovi in ujemanja Q3 |
+| Točka | Rezultati |
+|---|---|
+| 4 in 6 – uvoz in posodobitve | mongodb_export/*.json |
+| 5.1 – pogostost | osnovne_analize.json → pogostost |
+| 5.2 – TF-IDF | osnovne_analize.json → tfidf, top |
+| 5.4 – besedne vrste in dolžine stavkov | osnovne_analize.json → pos, dolzine, dolzineVrste |
+| 7 – primerjava | osnovne_analize.json → skupne; primerjava.json |
+| 8 – iskanje | iskanja.json |
 
-## Pet izvedenih iskanj
+Za pogostost in TF-IDF ponovi poizvedbo za v01, v02, v03 in v04. Za izpis vseh ocen TF-IDF odstrani zadnja dva koraka ($match in $limit). Pri primerjavi uporabi vseh šest dvojic: v01–v02, v01–v03, v01–v04, v02–v03, v02–v04, v03–v04. Rezultati so shranjeni za vse dvojice.
 
-Spodnja oblika Q1, Q2, Q4 in Q5 prikazuje jedro uporabljenih filtrov brez izpisne projekcije in razvrstitve. Q3 je dejansko izveden z `$lookup`, `$setIntersection` in `$match`; celotni cevovod je v JS.
+## Pet iskanj
 
-```javascript
-// Q1: tema
-db.videoposnetki.find({teme: "poplave in obnova"});
-// Q2: vsaj ena od navedenih iskalnih besed
-db.videoposnetki.find({iskalne_besede: {$in: ["savinja","kamnik","hiša","vodotok"]}});
-// Q3: referenca v01
-// Celotna agregacija: poizvedbe.mongodb.js, oznaka Q3.
-// Q4: tema in obdobje
-db.videoposnetki.find({teme:"poplave in obnova",datum:{$gte:"2024-08-01",$lte:"2024-08-31"}});
-// Q5: vrsta in tema
-db.videoposnetki.find({vrsta:"informativni prispevek",teme:"poplave in obnova"});
-```
+| Poizvedba | Rezultat |
+|---|---|
+| Q1 – po temi | v01, v02, v03, v04 |
+| Q2 – vsaj ena ključna beseda | v01, v02, v03, v04 |
+| Q3 – skupne iskalne besede z v01 | v02, v03, v04 |
+| Q4 – tema in obdobje | v01, v02, v03 |
+| Q5 – vrsta in tema | v01, v02 |
+
+Celotne poizvedbe Q1–Q5 so v datoteki poizvedbe.mongodb.js.
