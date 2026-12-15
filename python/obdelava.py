@@ -1,4 +1,3 @@
-"""Lematizacija besedila in priprava JSON za MongoDB."""
 from pathlib import Path
 import json
 import re
@@ -8,7 +7,6 @@ projekt = Path(__file__).resolve().parents[1]
 izhod = projekt / "json"
 izhod.mkdir(exist_ok=True)
 
-# Seznam iz predavanj z dodano besedo »da«, tako kot pri prvem izračunu.
 stop_besede = set("""a ali ampak bi bil bila bile bili bilo biti blizu bo bodo bom bomo boste bova boš brez če cel cela
 celo da dan danes do dol dva ga gor hoče hočem i in iz ja jaz je ji jih jim jo ju kaj kam kar kateri katere katerega
 katerem katero kdaj kdo ker ki kje kjer kot krog lahko le lep malo manj med me mi mnogo moj moja moje mu na nad
@@ -18,8 +16,7 @@ se sedaj sem smo so spet sta ste stran tako tam te tega tej tem težko ti tista 
 tudi tvoj tvoja tvoje u v vendar več ves vsa vse vsi za zato zelo že zdaj čeprav kajti ko koli medtem nato potem
 ravno skoraj""".split())
 
-# Modele naložimo samo prvič:
-# classla.download("sl")
+# classla.download("sl") # samo prvič
 nlp = classla.Pipeline("sl", processors="tokenize,pos,lemma", use_gpu=False)
 videi = json.loads((projekt / "json" / "videoposnetki.json").read_text(encoding="utf-8"))
 
@@ -46,7 +43,6 @@ for video in videi:
             if del_govora in ("PUNCT", "NUM", "SYM") or not re.search(r"[^\W\d_]", beseda):
                 continue
 
-            # Stop besede štejem v stavku, ne shranim pa jih v zbirko besede.
             stevilo_besed += 1
             if beseda in stop_besede or lema in stop_besede:
                 continue
