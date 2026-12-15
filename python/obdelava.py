@@ -25,7 +25,7 @@ for video in videi:
     besedilo = (projekt / "prepisi" / f"{video_id}.txt").read_text(encoding="utf-8-sig")
     dokument = nlp(besedilo.strip())
     besede = []
-    stavki = []
+    stavki = [] 
 
     for sentence_id, stavek in enumerate(dokument.sentences, 1):
         podatki = {

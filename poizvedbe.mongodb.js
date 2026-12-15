@@ -53,7 +53,7 @@ db.stavki.aggregate([
     {$sort: {_id: 1}}
 ]);
 
-// 5.4 Povprečna dolžina stavkov po vrstah videov
+// 5.4 Povprečna dolžina stavkov po vrstah videov.
 use("seminarska_poplave");
 db.stavki.aggregate([
     {$group: {_id: "$tip_teksta", povprecje: {$avg: "$stevilo_besed"}, stavki: {$sum: 1}}}
